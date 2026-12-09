@@ -1,0 +1,44 @@
+{
+ "_note": "Natale 2026 da atlantea.news e naxostimes.gr, raccolti il 9 dicembre 2026.",
+ "updated": "2026-12-09",
+ "page": {
+  "brand": "Lovesantorini",
+  "email": "info@lovesantorini.eu",
+  "title": {
+   "it": "Sapori dell'isola.",
+   "de": "Geschmack der Insel.",
+   "en": "Island flavours.",
+   "el": "Γεύσεις του νησιού."
+  },
+  "intro": {
+   "it": "A Natale la piazza di Fira diventa un villaggio con casette, giochi e concerti. Il resto dell'anno i prodotti dell'isola si comprano nelle cantine e nelle botteghe dei paesi.",
+   "de": "Zu Weihnachten wird der Hauptplatz von Fira zum Dorf mit Buden, Spielen und Konzerten. Den Rest des Jahres kauft man die Produkte der Insel in Weingütern und Dorfläden.",
+   "en": "At Christmas the main square of Fira becomes a village of stalls, games and concerts. The rest of the year, island produce is sold at the wineries and village shops.",
+   "el": "Τα Χριστούγεννα η κεντρική πλατεία των Φηρών γίνεται χωριό με πάγκους, παιχνίδια και συναυλίες. Τον υπόλοιπο χρόνο τα προϊόντα του νησιού πωλούνται στα οινοποιεία και στα μαγαζιά των χωριών."
+  },
+  "weeklyIntro": {
+   "it": "Da cercare tutto l'anno: l'Assyrtiko e il Vinsanto, i pomodorini secchi, la fava di Santorini e i capperi.",
+   "de": "Das ganze Jahr zu suchen: Assyrtiko und Vinsanto, getrocknete Kirschtomaten, die Fava von Santorin und Kapern.",
+   "en": "Worth looking for all year: Assyrtiko and Vinsanto wines, sun-dried cherry tomatoes, Santorini fava and capers.",
+   "el": "Αξίζει να τα αναζητήσετε όλο τον χρόνο: Ασύρτικο και Βινσάντο, ντοματάκια, φάβα Σαντορίνης και κάπαρη."
+  }
+ },
+ "christmas": [
+  {
+   "name": "Χριστουγεννιάτικο Χωριό (Christmas Village)",
+   "town": "Fira",
+   "where": "Central square",
+   "sponda": "caldera",
+   "from": "2026-12-04",
+   "to": "2027-01-03",
+   "text": {
+    "it": "Il villaggio di Natale del Comune di Thira: ingresso libero, dal lunedì al venerdì 17-21, sabato, domenica, 25 dicembre e 1° gennaio 14-21. Laboratori per bambini quasi ogni giorno e concerti il 12, 16 e 20 dicembre.",
+    "de": "Das Weihnachtsdorf der Gemeinde Thira: Eintritt frei, Montag bis Freitag 17-21 Uhr, Samstag, Sonntag, 25. Dezember und 1. Januar 14-21 Uhr. Fast täglich Kinderwerkstätten, Konzerte am 12., 16. und 20. Dezember.",
+    "en": "The Municipality of Thira’s Christmas village: free entry, Monday to Friday 5-9pm, Saturday, Sunday, 25 December and 1 January 2-9pm. Children’s workshops almost every day and concerts on 12, 16 and 20 December.",
+    "el": "Το Χριστουγεννιάτικο Χωριό του Δήμου Θήρας: ελεύθερη είσοδος, Δευτέρα ως Παρασκευή 17:00-21:00, Σάββατο, Κυριακή, 25 Δεκεμβρίου και 1 Ιανουαρίου 14:00-21:00. Εργαστήρια για παιδιά σχεδόν κάθε μέρα και συναυλίες στις 12, 16 και 20 Δεκεμβρίου."
+   },
+   "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/"
+  }
+ ],
+ "markets": []
+}

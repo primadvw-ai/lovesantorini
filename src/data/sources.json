@@ -1,0 +1,333 @@
+{
+ "_note": "Fonti lette da scripts/aggregate.mjs. type: rss | jsonld | manual | openmeteo.",
+ "news": [
+  {
+   "id": "gnews",
+   "name": "Google News",
+   "type": "rss",
+   "gnews": true,
+   "filter": true,
+   "url": "https://news.google.com/rss/search?q=%CE%A3%CE%B1%CE%BD%CF%84%CE%BF%CF%81%CE%AF%CE%BD%CE%B7%20when%3A7d&hl=el&gl=GR&ceid=GR:el"
+  }
+ ],
+ "events": [
+  {
+   "id": "redazione",
+   "name": "Redazione Lovesantorini",
+   "type": "manual",
+   "items": [
+    {
+     "title": "Χριστουγεννιάτικο Χωριό (Christmas Village)",
+     "category": "mercato",
+     "start": "2026-12-04",
+     "end": "2027-01-03",
+     "town": "Fira",
+     "place": "Fira, central square",
+     "sponda": "caldera",
+     "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/",
+     "sourceName": "Atlantea"
+    },
+    {
+     "title": "Christmas Slime",
+     "category": "famiglie",
+     "start": "2026-12-09",
+     "end": "2026-12-09",
+     "town": "Fira",
+     "place": "Fira, central square",
+     "sponda": "caldera",
+     "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/",
+     "sourceName": "Atlantea"
+    },
+    {
+     "title": "Εργαστήρι Παραμυθιού (storytelling workshop)",
+     "category": "famiglie",
+     "start": "2026-12-11",
+     "end": "2026-12-11",
+     "town": "Fira",
+     "place": "Fira, central square",
+     "sponda": "caldera",
+     "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/",
+     "sourceName": "Atlantea"
+    },
+    {
+     "title": "Μουσικοπαίζω και μαθαίνω (music show for children)",
+     "category": "famiglie",
+     "start": "2026-12-12",
+     "end": "2026-12-12",
+     "town": "Fira",
+     "place": "Fira, central square",
+     "sponda": "caldera",
+     "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/",
+     "sourceName": "Atlantea"
+    },
+    {
+     "title": "Scarlet Nights in concert",
+     "category": "cultura",
+     "start": "2026-12-12",
+     "end": "2026-12-12",
+     "town": "Fira",
+     "place": "Fira, central square",
+     "sponda": "caldera",
+     "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/",
+     "sourceName": "Atlantea"
+    },
+    {
+     "title": "Χριστουγεννιάτικοι Πίνακες (Christmas paintings)",
+     "category": "famiglie",
+     "start": "2026-12-15",
+     "end": "2026-12-15",
+     "town": "Fira",
+     "place": "Fira, central square",
+     "sponda": "caldera",
+     "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/",
+     "sourceName": "Atlantea"
+    },
+    {
+     "title": "Χριστουγεννιάτικο Φωτεινό Show (light show)",
+     "category": "famiglie",
+     "start": "2026-12-16",
+     "end": "2026-12-16",
+     "town": "Fira",
+     "place": "Fira, central square",
+     "sponda": "caldera",
+     "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/",
+     "sourceName": "Atlantea"
+    },
+    {
+     "title": "Μπάντα για τρεις in concert",
+     "category": "cultura",
+     "start": "2026-12-16",
+     "end": "2026-12-16",
+     "town": "Fira",
+     "place": "Fira, central square",
+     "sponda": "caldera",
+     "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/",
+     "sourceName": "Atlantea"
+    },
+    {
+     "title": "Ζωγραφίζουμε Χριστουγεννιάτικες Μπάλες (painting baubles)",
+     "category": "famiglie",
+     "start": "2026-12-17",
+     "end": "2026-12-17",
+     "town": "Fira",
+     "place": "Fira, central square",
+     "sponda": "caldera",
+     "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/",
+     "sourceName": "Atlantea"
+    },
+    {
+     "title": "Christmas Cooking",
+     "category": "famiglie",
+     "start": "2026-12-18",
+     "end": "2026-12-18",
+     "town": "Fira",
+     "place": "Fira, central square",
+     "sponda": "caldera",
+     "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/",
+     "sourceName": "Atlantea"
+    },
+    {
+     "title": "Bubbles, Παιχνίδια & Χορός (bubbles, games and dance)",
+     "category": "famiglie",
+     "start": "2026-12-19",
+     "end": "2026-12-19",
+     "town": "Fira",
+     "place": "Fira, central square",
+     "sponda": "caldera",
+     "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/",
+     "sourceName": "Atlantea"
+    },
+    {
+     "title": "Νησιώτικο γλέντι με τον Αργύρη Αρβανίτη (island music night)",
+     "category": "cultura",
+     "start": "2026-12-20",
+     "end": "2026-12-20",
+     "town": "Fira",
+     "place": "Fira, central square",
+     "sponda": "caldera",
+     "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/",
+     "sourceName": "Atlantea"
+    },
+    {
+     "title": "Ζωγραφίζουμε Ξύλινες Φιγούρες (painting wooden figures)",
+     "category": "famiglie",
+     "start": "2026-12-21",
+     "end": "2026-12-21",
+     "town": "Fira",
+     "place": "Fira, central square",
+     "sponda": "caldera",
+     "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/",
+     "sourceName": "Atlantea"
+    },
+    {
+     "title": "Christmas Slime",
+     "category": "famiglie",
+     "start": "2026-12-22",
+     "end": "2026-12-22",
+     "town": "Fira",
+     "place": "Fira, central square",
+     "sponda": "caldera",
+     "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/",
+     "sourceName": "Atlantea"
+    },
+    {
+     "title": "Christmas Cooking",
+     "category": "famiglie",
+     "start": "2026-12-23",
+     "end": "2026-12-23",
+     "town": "Fira",
+     "place": "Fira, central square",
+     "sponda": "caldera",
+     "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/",
+     "sourceName": "Atlantea"
+    },
+    {
+     "title": "Magic Show & Χριστουγεννιάτικα Παιχνίδια",
+     "category": "famiglie",
+     "start": "2026-12-24",
+     "end": "2026-12-24",
+     "town": "Fira",
+     "place": "Fira, central square",
+     "sponda": "caldera",
+     "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/",
+     "sourceName": "Atlantea"
+    },
+    {
+     "title": "Χριστουγεννιάτικα Παιχνίδια & Εκπλήξεις (games and surprises)",
+     "category": "famiglie",
+     "start": "2026-12-25",
+     "end": "2026-12-25",
+     "town": "Fira",
+     "place": "Fira, central square",
+     "sponda": "caldera",
+     "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/",
+     "sourceName": "Atlantea"
+    },
+    {
+     "title": "Χριστουγεννιάτικες Κατασκευές (Christmas crafts)",
+     "category": "famiglie",
+     "start": "2026-12-26",
+     "end": "2026-12-26",
+     "town": "Fira",
+     "place": "Fira, central square",
+     "sponda": "caldera",
+     "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/",
+     "sourceName": "Atlantea"
+    },
+    {
+     "title": "Φτιάχνουμε τα δικά μας Squishy",
+     "category": "famiglie",
+     "start": "2026-12-28",
+     "end": "2026-12-28",
+     "town": "Fira",
+     "place": "Fira, central square",
+     "sponda": "caldera",
+     "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/",
+     "sourceName": "Atlantea"
+    },
+    {
+     "title": "Ζωγραφίζουμε Χριστουγεννιάτικους Πίνακες",
+     "category": "famiglie",
+     "start": "2026-12-29",
+     "end": "2026-12-29",
+     "town": "Fira",
+     "place": "Fira, central square",
+     "sponda": "caldera",
+     "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/",
+     "sourceName": "Atlantea"
+    },
+    {
+     "title": "Φτιάχνουμε Ημερολόγια για το νέο έτος (new year calendars)",
+     "category": "famiglie",
+     "start": "2026-12-30",
+     "end": "2026-12-30",
+     "town": "Fira",
+     "place": "Fira, central square",
+     "sponda": "caldera",
+     "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/",
+     "sourceName": "Atlantea"
+    },
+    {
+     "title": "Bubble Show & Mascot Rudolph",
+     "category": "famiglie",
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "town": "Fira",
+     "place": "Fira, central square",
+     "sponda": "caldera",
+     "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/",
+     "sourceName": "Atlantea"
+    },
+    {
+     "title": "Γιορτινές Κατασκευές για το νέο έτος (new year crafts)",
+     "category": "famiglie",
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "town": "Fira",
+     "place": "Fira, central square",
+     "sponda": "caldera",
+     "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/",
+     "sourceName": "Atlantea"
+    },
+    {
+     "title": "Slime Workshop",
+     "category": "famiglie",
+     "start": "2027-01-02",
+     "end": "2027-01-02",
+     "town": "Fira",
+     "place": "Fira, central square",
+     "sponda": "caldera",
+     "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/",
+     "sourceName": "Atlantea"
+    },
+    {
+     "title": "Kids Cooking: Φτιάχνουμε Μπισκότα (biscuits)",
+     "category": "famiglie",
+     "start": "2027-01-03",
+     "end": "2027-01-03",
+     "town": "Fira",
+     "place": "Fira, central square",
+     "sponda": "caldera",
+     "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/",
+     "sourceName": "Atlantea"
+    },
+    {
+     "title": "Free admission: Akrotiri and Museum of Prehistoric Thera",
+     "category": "cultura",
+     "start": "2026-12-20",
+     "end": "2026-12-20",
+     "town": "Akrotiri",
+     "place": "Archaeological site",
+     "sponda": "sud",
+     "url": "https://www.hh.gr/en/destinations/akrotiri-thera/",
+     "sourceName": "Hellenic Heritage"
+    },
+    {
+     "title": "Free admission: Akrotiri and Museum of Prehistoric Thera",
+     "category": "cultura",
+     "start": "2027-01-03",
+     "end": "2027-01-03",
+     "town": "Akrotiri",
+     "place": "Archaeological site",
+     "sponda": "sud",
+     "url": "https://www.hh.gr/en/destinations/akrotiri-thera/",
+     "sourceName": "Hellenic Heritage"
+    }
+   ]
+  }
+ ],
+ "weather": [
+  {
+   "id": "fira",
+   "name": "Fira",
+   "lat": 36.4167,
+   "lon": 25.432
+  },
+  {
+   "id": "oia",
+   "name": "Oia",
+   "lat": 36.4618,
+   "lon": 25.3753
+  }
+ ]
+}

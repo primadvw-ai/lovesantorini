@@ -1,0 +1,110 @@
+{
+ "_note": "Spazio In evidenza in collaborazione con GetYourGuide (affiliazione). Prezzi non indicati: si vedono su GetYourGuide.",
+ "partnerId": "WYIJT6O",
+ "pricesChecked": null,
+ "themes": [
+  {
+   "q": "Santorini caldera cruise",
+   "img": "/img/gyg-barca.jpg",
+   "cat": "barca",
+   "place": "Fira",
+   "t": {
+    "it": "La caldera in barca",
+    "de": "Die Caldera mit dem Boot",
+    "en": "The caldera by boat",
+    "el": "Η καλντέρα με σκάφος"
+   },
+   "s": {
+    "it": "Vulcano, sorgenti calde e tramonto",
+    "de": "Vulkan, heiße Quellen und Sonnenuntergang",
+    "en": "Volcano, hot springs and sunset",
+    "el": "Ηφαίστειο, θερμές πηγές και ηλιοβασίλεμα"
+   },
+   "dur": {
+    "it": "3-6 ore",
+    "de": "3-6 Stunden",
+    "en": "3-6 hours",
+    "el": "3-6 ώρες"
+   }
+  },
+  {
+   "q": "Santorini wine tour",
+   "img": "/img/gyg-vino.jpg",
+   "cat": "gusto",
+   "place": "Pyrgos",
+   "t": {
+    "it": "Le cantine di Santorini",
+    "de": "Die Weingüter Santorins",
+    "en": "Santorini wineries",
+    "el": "Τα οινοποιεία της Σαντορίνης"
+   },
+   "s": {
+    "it": "Assyrtiko e Vinsanto in degustazione",
+    "de": "Assyrtiko und Vinsanto zur Verkostung",
+    "en": "Assyrtiko and Vinsanto tastings",
+    "el": "Γευσιγνωσία Ασύρτικου και Βινσάντο"
+   },
+   "dur": {
+    "it": "3-5 ore",
+    "de": "3-5 Stunden",
+    "en": "3-5 hours",
+    "el": "3-5 ώρες"
+   }
+  },
+  {
+   "q": "Akrotiri guided tour",
+   "img": "/img/gyg-akrotiri.jpg",
+   "cat": "cultura",
+   "place": "Akrotiri",
+   "t": {
+    "it": "Akrotiri con una guida",
+    "de": "Akrotiri mit Guide",
+    "en": "Akrotiri with a guide",
+    "el": "Ακρωτήρι με ξεναγό"
+   },
+   "s": {
+    "it": "La città dell'età del bronzo",
+    "de": "Die bronzezeitliche Stadt",
+    "en": "The Bronze Age town",
+    "el": "Η πόλη της Εποχής του Χαλκού"
+   },
+   "dur": {
+    "it": "2-4 ore",
+    "de": "2-4 Stunden",
+    "en": "2-4 hours",
+    "el": "2-4 ώρες"
+   }
+  },
+  {
+   "q": "Fira to Oia hike",
+   "img": "/img/gyg-hike.jpg",
+   "cat": "sport",
+   "place": "Fira",
+   "t": {
+    "it": "A piedi sulla caldera",
+    "de": "Zu Fuß über die Caldera",
+    "en": "Walking the caldera",
+    "el": "Με τα πόδια στην καλντέρα"
+   },
+   "s": {
+    "it": "Da Fira a Oia con una guida",
+    "de": "Von Fira nach Oia mit Guide",
+    "en": "From Fira to Oia with a guide",
+    "el": "Από τα Φηρά στην Οία με ξεναγό"
+   },
+   "dur": {
+    "it": "3-5 ore",
+    "de": "3-5 Stunden",
+    "en": "3-5 hours",
+    "el": "3-5 ώρες"
+   }
+  }
+ ],
+ "places": {
+  "fira": "Fira",
+  "oia": "Oia",
+  "imerovigli": "Imerovigli",
+  "pyrgos": "Pyrgos",
+  "kamari-perissa": "Kamari"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "updated": null,
+ "points": [
+  {
+   "id": "fira",
+   "name": "Fira",
+   "lat": 36.4167,
+   "lon": 25.432,
+   "temp": null,
+   "code": null,
+   "wind": null,
+   "gust": null,
+   "dir": null,
+   "dirName": "",
+   "time": null
+  },
+  {
+   "id": "oia",
+   "name": "Oia",
+   "lat": 36.4618,
+   "lon": 25.3753,
+   "temp": null,
+   "code": null,
+   "wind": null,
+   "gust": null,
+   "dir": null,
+   "dirName": "",
+   "time": null
+  }
+ ]
+}
