@@ -1,31 +1,31 @@
 {
- "updated": null,
+ "updated": "2026-12-10T14:32:38.936Z",
  "points": [
   {
    "id": "fira",
    "name": "Fira",
    "lat": 36.4167,
    "lon": 25.432,
-   "temp": null,
-   "code": null,
-   "wind": null,
-   "gust": null,
-   "dir": null,
-   "dirName": "",
-   "time": null
+   "temp": 13.3,
+   "code": 80,
+   "wind": 18,
+   "gust": 38.5,
+   "dir": 254,
+   "dirName": "O",
+   "time": "2026-12-10T15:30"
   },
   {
    "id": "oia",
    "name": "Oia",
    "lat": 36.4618,
    "lon": 25.3753,
-   "temp": null,
-   "code": null,
-   "wind": null,
-   "gust": null,
-   "dir": null,
-   "dirName": "",
-   "time": null
+   "temp": 14.3,
+   "code": 80,
+   "wind": 23.7,
+   "gust": 36,
+   "dir": 256,
+   "dirName": "O",
+   "time": "2026-12-10T15:30"
   }
  ]
 }
