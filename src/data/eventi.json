@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:58:06.264Z",
+ "updated": "2026-12-17T05:57:48.871Z",
  "events": [
   {
    "id": "christmas-village-2026-12-04",
@@ -7,32 +7,6 @@
    "title": "Χριστουγεννιάτικο Χωριό (Christmas Village)",
    "start": "2026-12-04",
    "end": "2027-01-03",
-   "town": "Fira",
-   "place": "Fira, central square",
-   "sponda": "caldera",
-   "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/",
-   "sourceName": "Atlantea",
-   "source": "redazione"
-  },
-  {
-   "id": "in-concert-2026-12-16",
-   "category": "cultura",
-   "title": "Μπάντα για τρεις in concert",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "town": "Fira",
-   "place": "Fira, central square",
-   "sponda": "caldera",
-   "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/",
-   "sourceName": "Atlantea",
-   "source": "redazione"
-  },
-  {
-   "id": "show-light-show-2026-12-16",
-   "category": "famiglie",
-   "title": "Χριστουγεννιάτικο Φωτεινό Show (light show)",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
    "town": "Fira",
    "place": "Fira, central square",
    "sponda": "caldera",
