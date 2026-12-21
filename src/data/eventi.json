@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:07:31.532Z",
+ "updated": "2026-12-21T05:46:55.119Z",
  "events": [
   {
    "id": "christmas-village-2026-12-04",
@@ -7,32 +7,6 @@
    "title": "Χριστουγεννιάτικο Χωριό (Christmas Village)",
    "start": "2026-12-04",
    "end": "2027-01-03",
-   "town": "Fira",
-   "place": "Fira, central square",
-   "sponda": "caldera",
-   "url": "https://atlantea.news/xristougenniatiko_xorio_sta_fira_apo_tis_4dec_programma_ekdiloseon/",
-   "sourceName": "Atlantea",
-   "source": "redazione"
-  },
-  {
-   "id": "free-admission-akrotiri-and-museum-of-prehistoric-thera-2026-12-20",
-   "category": "cultura",
-   "title": "Free admission: Akrotiri and Museum of Prehistoric Thera",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "town": "Akrotiri",
-   "place": "Archaeological site",
-   "sponda": "sud",
-   "url": "https://www.hh.gr/en/destinations/akrotiri-thera/",
-   "sourceName": "Hellenic Heritage",
-   "source": "redazione"
-  },
-  {
-   "id": "island-music-night-2026-12-20",
-   "category": "cultura",
-   "title": "Νησιώτικο γλέντι με τον Αργύρη Αρβανίτη (island music night)",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
    "town": "Fira",
    "place": "Fira, central square",
    "sponda": "caldera",
