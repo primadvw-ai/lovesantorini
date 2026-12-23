@@ -8,6 +8,13 @@
    "gnews": true,
    "filter": true,
    "url": "https://news.google.com/rss/search?q=%CE%A3%CE%B1%CE%BD%CF%84%CE%BF%CF%81%CE%AF%CE%BD%CE%B7%20when%3A7d&hl=el&gl=GR&ceid=GR:el"
+  },
+  {
+   "id": "atlantea",
+   "name": "Atlantea",
+   "type": "rss",
+   "filter": true,
+   "url": "https://atlantea.news/feed/"
   }
  ],
  "events": [
