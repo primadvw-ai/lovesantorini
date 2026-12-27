@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-26T20:10:26.839Z",
+  "updated": "2026-12-27T05:52:12.659Z",
   "items": [
+    {
+      "title": "Jet2: Νέα σύνδεση Gatwick–Σαντορίνη από τις 27 Μαΐου 2027 – Σχεδόν 2 εκατ. θέσεις προς Ελλάδα και ισχυρότερο μοντέλο απευθείας πωλήσεων",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRjJjeEZRV2JfN0QzSTZySlVvUVBSZHFHalBqd3RnNFd2THZpaXQ2eGJ2ZmNCX1kzNU5BZ2pWeHNtcmZzcEZyc0o0LWxjY1NETDVybFF4a09IcDBIaUg2VkdHeDdTU3dTNHI4U2t4SmtwWF9jc1Z2TUI2RExIeEw3MlJJcER2YVFaN1UtZEZwRWpaYm1TZEZWbHJoc3pGeF9lelpJY2ZPMHJrbzJfRDFMcHVwUk5KQQ?oc=5",
+      "date": "2026-12-26T21:58:00.000Z",
+      "source": "gnews",
+      "sourceName": "Tornos News",
+      "sponda": null,
+      "town": null,
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNRjJjeEZRV2JfN0QzSTZySlVvUVBSZHFHalBqd3RnNFd2THZpaXQ2eGJ2ZmNCX1kzNU5BZ2pWeHNtcmZzcEZyc0o0LWxjY1NETDVybFF4a09IcDBIaUg2VkdHeDdTU3dTNHI4U2t4SmtwWF9jc1Z2TUI2RExIeEw3MlJJcER2YVFaN1UtZEZwRWpaYm1TZEZWbHJoc3pGeF9lelpJY2ZPMHJrbzJfRDFMcHVwUk5KQQ?oc=5\" target=\"_blank\"&gt;Jet2: Νέα σύνδεση Gatwick–Σαντορίνη από τις 27 Μαΐου 2027 – Σχεδόν 2 εκατ. θέσεις προς Ελλάδα και ισχυρότερο μοντέλο απευθείας πωλήσεων&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Tornos News&lt;/font&gt;"
+    },
     {
       "title": "Blue Star 1 – Στις 07:25 η αναχώρηση από τον Πειραιά για Πάρο, Νάξο και Σαντορίνη",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1za29UVzFNbmN3Q2ZMNDUxSVlRMF9yX3dILU9MbXpDb1VCUlhCUlBTUGZhRVFKb1hKcXBsamRpdGlnQ25wdFY5TDBjY2lSOFVUUHRDTUQ2YmlCZUhxSUUyVjQ4WEt6TnpGVC1rUUpwcFRGUEk?oc=5",
@@ -193,24 +203,72 @@
     }
   ],
   "network": {
-    "updated": "2026-12-26T20:10:31.011Z",
+    "updated": "2026-12-27T05:52:17.841Z",
     "live": 23,
     "items": {
       "en": [
         {
           "p": "lovegarda",
-          "t": "Driving on Sunday 27 December: roadworks to know about in Lonato, Dro and Malcesine",
-          "s": "Road closures in Lonato del Garda and Dro, no alternating traffic in Malcesine on Sundays. Works also in Bussolengo.",
-          "d": "2026-12-26",
-          "u": "https://lovegarda.eu/en/news/domenica-27-dicembre-al-volante-i-cantieri-da-conoscere-tra-lonato-dro/",
-          "i": "https://lovegarda.eu/img/hero-3.jpg"
+          "t": "New Year's Eve in Riva: an open-air dance floor in the town centre",
+          "s": "On Thursday 31 December, Radio VivaFm DJs play from 10.30 pm in Piazza Garibaldi and Piazza Battisti to welcome 2027.",
+          "d": "2026-12-27",
+          "u": "https://lovegarda.eu/en/news/san-silvestro-a-riva-il-centro-diventa-una-pista-da-ballo/",
+          "i": "https://lovegarda.eu/img/sp-riva.jpg"
+        },
+        {
+          "p": "loveportofino",
+          "t": "From Camogli to Genoa's old town: a fresh start for fishermen on Via di Ravecca",
+          "s": "Fishermen from Camogli are coming to Via di Ravecca in Genoa and see the move as a new beginning.",
+          "d": "2026-12-27",
+          "u": "https://loveportofino.eu/en/news/da-camogli-al-centro-di-genova-i-pescatori-ripartono-da-via-di-ravecca/",
+          "i": "https://loveportofino.eu/img/hero-2.jpg"
+        },
+        {
+          "p": "lovericcione",
+          "t": "Seaside on the slopes: Riccione advertises in the Dolomites until April",
+          "s": "Riccione has renewed its partnership with the Folgarida Marilleva lift company: the beach town appears in the mountains in winter, and the mountains come to the coast in summer.",
+          "d": "2026-12-27",
+          "u": "https://lovericcione.eu/en/news/riccione-si-mostra-agli-sciatori-spot-sulle-piste-fino-ad-aprile/",
+          "i": "https://lovericcione.eu/img/hero-3.jpg"
+        },
+        {
+          "p": "lovecapri",
+          "t": "Lights, camera, Capri: Capri-Hollywood puts film back in focus",
+          "s": "Cinema is back in the spotlight on Capri with Capri-Hollywood, turning attention to the island in late December.",
+          "d": "2026-12-27",
+          "u": "https://lovecapri.eu/en/news/ciak-sull-isola-con-capri-hollywood-torna-il-grande-schermo/",
+          "i": "https://lovecapri.eu/img/loc-capri.jpg"
+        },
+        {
+          "p": "lovesmeralda",
+          "t": "Luminance on the Costa Smeralda: a sea giant with its own cinema",
+          "s": "A Ukrainian tycoon's superyacht, valued at 500 million euros, is on the Costa Smeralda. Its features include a helipad and a cinema.",
+          "d": "2026-12-27",
+          "u": "https://lovesmeralda.eu/en/news/in-costa-smeralda-spicca-luminance-il-gigante-del-mare-con-cinema-a-bo/",
+          "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
+        },
+        {
+          "p": "lovecampiglio",
+          "t": "Al-B.Band to play Piano 54 in Madonna di Campiglio on 30 December",
+          "s": "On the day before New Year's Eve, Piano 54 in Madonna di Campiglio will feature music from the Al-B.Band.",
+          "d": "2026-12-27",
+          "u": "https://lovecampiglio.eu/en/news/campiglio-il-30-dicembre-si-ascolta-la-al-b-band-al-piano-54/",
+          "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "From the bar table to school: keeping Formentera's card games alive",
+          "s": "The island's traditional card games are the focus of a revival that reaches from local bars into classrooms.",
+          "d": "2026-12-27",
+          "u": "https://loveformentera.eu/news/formentera-vuole-salvare-le-sue-carte-il-gioco-passa-dal-bar-alla-scuo/",
+          "i": "https://loveformentera.eu/img/hero-2.jpg"
         },
         {
           "p": "lovecomo",
-          "t": "Como old town: push your bike in several areas, with new signs due by June",
-          "s": "The city has approved 62,000 euros for new signs in the historic centre. Here is what visitors on bikes, scooters or in cars should know.",
+          "t": "Como to repair Via Santa Marta after flood damage",
+          "s": "A 155,000 euro project to restore the road, safety barriers and other damaged structures has been approved. Work is expected to last 72 days.",
           "d": "2026-12-26",
-          "u": "https://lovecomo.eu/en/news/como-in-centro-bici-a-mano-in-diverse-zone-i-nuovi-cartelli-previsti-e/",
+          "u": "https://lovecomo.eu/en/news/como-via-santa-marta-si-ricostruisce-dopo-l-esondazione/",
           "i": "https://lovecomo.eu/img/co-como.jpg"
         },
         {
@@ -230,28 +288,12 @@
           "i": "https://loveforte.eu/img/loc-pietrasanta.jpg"
         },
         {
-          "p": "loveportofino",
-          "t": "Golf on the quayside: Rapallo's Riva harbour to become a course",
-          "s": "Under the name \"Golf street\", Bena is set to turn Porto Riva in Rapallo into an unusual playing field.",
-          "d": "2026-12-26",
-          "u": "https://loveportofino.eu/en/news/a-rapallo-il-golf-scende-in-banchina-porto-riva-diventa-un-campo/",
-          "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
-        },
-        {
           "p": "lovesanremo",
-          "t": "Sanremo 77: early guessing begins for the Eurovision night",
-          "s": "Fans are already asking which leading artists could win the evening linked to Eurovision. For now, these are only predictions.",
+          "t": "Sanremo baseball: three youngsters keep training through winter",
+          "s": "Three prospects from Sanremo Baseball, the town's club, are already at work in Winter Camps.",
           "d": "2026-12-26",
-          "u": "https://lovesanremo.eu/en/news/sanremo-77-si-apre-il-toto-nomi-per-la-serata-eurovision/",
+          "u": "https://lovesanremo.eu/en/news/baseball-a-sanremo-tre-giovani-si-allenano-anche-d-inverno/",
           "i": "https://lovesanremo.eu/img/loc-sanremo.jpg"
-        },
-        {
-          "p": "lovericcione",
-          "t": "Painter, architect and friar: Cattolica rediscovers Cesare Pronti",
-          "s": "On Tuesday 29 December at 5 pm, the Santa Croce municipal gallery hosts a public talk on the Baroque artist born in Cattolica in 1626.",
-          "d": "2026-12-26",
-          "u": "https://lovericcione.eu/en/news/pittore-architetto-e-frate-cattolica-riscopre-cesare-pronti-a-400-anni/",
-          "i": "https://lovericcione.eu/img/rc-cattolica.jpg"
         },
         {
           "p": "lovelignano",
@@ -263,19 +305,11 @@
         },
         {
           "p": "loveamalfi",
-          "t": "Festive music in Ravello: concerts at the Auditorium",
-          "s": "Ravello is offering holiday season concerts at its Auditorium. Check the programme, times and admission details before you go.",
+          "t": "Strong gusts in Maiori bring plaster down on Corso Reginna",
+          "s": "High winds caused plaster to break away from a building on a central street in Maiori. Pedestrians should take care.",
           "d": "2026-12-26",
-          "u": "https://loveamalfi.eu/en/news/feste-in-musica-a-ravello-appuntamento-in-auditorium/",
-          "i": "https://loveamalfi.eu/img/loc-ravello.jpg"
-        },
-        {
-          "p": "lovecapri",
-          "t": "Christmas traditions take the spotlight in a Capri Event TV special",
-          "s": "The programme \"Ma di cosa parliamo?\" has a special episode on Capri Event devoted to Christmas and tradition.",
-          "d": "2026-12-26",
-          "u": "https://lovecapri.eu/en/news/capri-event-dedica-al-natale-un-appuntamento-speciale-di-ma-di-cosa-pa/",
-          "i": "https://lovecapri.eu/img/loc-capri.jpg"
+          "u": "https://loveamalfi.eu/en/news/vento-forte-a-maiori-cade-intonaco-da-un-edificio-in-corso-reginna/",
+          "i": "https://loveamalfi.eu/img/loc-maiori.jpg"
         },
         {
           "p": "lovesalento",
@@ -294,28 +328,12 @@
           "i": "https://lovetaormina.eu/img/hero-3.jpg"
         },
         {
-          "p": "lovesmeralda",
-          "t": "In La Maddalena, a garden where community takes root",
-          "s": "Pollice Verde is an inclusive vegetable garden designed to nurture independence and a sense of community.",
-          "d": "2026-12-26",
-          "u": "https://lovesmeralda.eu/en/news/a-la-maddalena-un-orto-che-coltiva-inclusione/",
-          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
-        },
-        {
           "p": "lovecortina",
           "t": "Titian's final creative fever takes the stage in his home town",
           "s": "\"La luce di Tiziano\" premieres on Tuesday 29 December at 9 pm at the Cos.Mo. Auditorium, combining theatre and original music. Admission is free.",
           "d": "2026-12-26",
           "u": "https://lovecortina.eu/en/news/a-pieve-di-cadore-il-teatro-racconta-l-ultima-notte-creativa-di-tizian/",
           "i": "https://lovecortina.eu/img/loc-sanvito.jpg"
-        },
-        {
-          "p": "lovecampiglio",
-          "t": "Sea and snow: Campiglio and Riccione stay partners",
-          "s": "The Madonna di Campiglio ski area and the seaside town of Riccione are continuing their tourism partnership.",
-          "d": "2026-12-26",
-          "u": "https://lovecampiglio.eu/en/news/mare-e-neve-continua-l-intesa-tra-campiglio-e-riccione/",
-          "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
         },
         {
           "p": "lovelivigno",
@@ -343,19 +361,11 @@
         },
         {
           "p": "lovetenerife",
-          "t": "Bernadette Gorman: many worlds and a heart set on Tenerife",
-          "s": "Three nationalities, four languages and a deep bond with the island help to define Bernadette Gorman.",
+          "t": "Santa Cruz throws an early New Year's Eve party for children this Sunday",
+          "s": "On Sunday 27 December, Tenerife's capital says an early goodbye to 2026 with its traditional New Year's Eve celebration for children.",
           "d": "2026-12-26",
-          "u": "https://lovetenerife.eu/news/bernadette-gorman-una-storia-tra-piu-mondi-con-tenerife-nel-cuore/",
-          "i": "https://lovetenerife.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "loveformentera",
-          "t": "Housing in Formentera and Ibiza: the crisis goes on",
-          "s": "The housing problem on both islands remains unresolved, with no sign of letting up.",
-          "d": "2026-12-26",
-          "u": "https://loveformentera.eu/news/casa-a-formentera-e-ibiza-l-emergenza-continua/",
-          "i": "https://loveformentera.eu/img/hero-3.jpg"
+          "u": "https://lovetenerife.eu/news/capodanno-dei-bambini-a-santa-cruz-domenica-si-festeggia-in-anticipo/",
+          "i": "https://lovetenerife.eu/img/loc-santacruz.jpg"
         },
         {
           "p": "lovemykonos",
@@ -382,19 +392,43 @@
           "i": "https://loveiseo.eu/img/is-franciacorta.jpg"
         },
         {
+          "p": "lovericcione",
+          "t": "Cattolica to monitor town centre access with electronic gates",
+          "s": "Cameras at five points in Cattolica will monitor entry to restricted traffic and pedestrian areas. Installation is expected in early 2027, followed by a trial period.",
+          "d": "2026-12-27",
+          "u": "https://lovericcione.eu/en/news/cattolica-accessi-al-centro-sotto-controllo-elettronico-cinque-varchi/",
+          "i": "https://lovericcione.eu/img/rc-cattolica.jpg"
+        },
+        {
+          "p": "lovecampiglio",
+          "t": "Old lift cabins find new jobs in Campiglio",
+          "s": "Retired ski lift cabins are being given new uses, as suites, restaurants or bus stops.",
+          "d": "2026-12-27",
+          "u": "https://lovecampiglio.eu/en/news/a-campiglio-le-vecchie-cabinovie-cambiano-mestiere/",
+          "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Ibiza ferries: Formentera wants secure travel for residents",
+          "s": "The island is calling for changes to sea links with Ibiza so that people living on Formentera can rely on being able to travel.",
+          "d": "2026-12-27",
+          "u": "https://loveformentera.eu/news/traghetti-per-ibiza-formentera-vuole-garanzie-per-i-residenti/",
+          "i": "https://loveformentera.eu/img/hero-1.jpg"
+        },
+        {
           "p": "lovegarda",
-          "t": "Poems or a novel in your drawer? Desenzano writing contest open until 31 January",
-          "s": "Four categories, a free theme and a prize for young writers: entries close on 31 January 2027.",
+          "t": "Driving on Sunday 27 December: roadworks to know about in Lonato, Dro and Malcesine",
+          "s": "Road closures in Lonato del Garda and Dro, no alternating traffic in Malcesine on Sundays. Works also in Bussolengo.",
           "d": "2026-12-26",
-          "u": "https://lovegarda.eu/en/news/poesie-e-romanzi-nel-cassetto-a-desenzano-c-e-un-concorso-aperto-fino/",
-          "i": "https://lovegarda.eu/img/news-desenzano.jpg"
+          "u": "https://lovegarda.eu/en/news/domenica-27-dicembre-al-volante-i-cantieri-da-conoscere-tra-lonato-dro/",
+          "i": "https://lovegarda.eu/img/hero-3.jpg"
         },
         {
           "p": "lovecomo",
-          "t": "Como's Sinigaglia swimming pool will stay open in January 2027",
-          "s": "The city has extended the current operator's mandate by one month while the tender for a new one is completed, avoiding a temporary closure.",
+          "t": "Como old town: new rules for bikes and deliveries expected in June",
+          "s": "The city has set aside 62,000 euros for new signs in the restricted traffic zone. The bans and time slots will apply only once signage is in place, expected in June 2027.",
           "d": "2026-12-26",
-          "u": "https://lovecomo.eu/en/news/como-la-piscina-sinigaglia-resta-aperta-anche-a-gennaio-2027/",
+          "u": "https://lovecomo.eu/en/news/como-in-centro-storico-le-nuove-regole-per-bici-e-consegne-arriveranno/",
           "i": "https://lovecomo.eu/img/co-como.jpg"
         },
         {
@@ -415,34 +449,34 @@
         },
         {
           "p": "loveportofino",
-          "t": "Christmas in Santa Margherita Ligure: shows, an Elf and home visits",
-          "s": "Shows, musicals, the Great Elf and a Santa who comes to your home: this is the festive season in Santa Margherita Ligure.",
+          "t": "Golf on the quayside: Rapallo's Riva harbour to become a course",
+          "s": "Under the name \"Golf street\", Bena is set to turn Porto Riva in Rapallo into an unusual playing field.",
           "d": "2026-12-26",
-          "u": "https://loveportofino.eu/en/news/santa-margherita-ligure-un-natale-tra-palco-elfi-e-visite-a-domicilio/",
-          "i": "https://loveportofino.eu/img/hero-4.jpg"
+          "u": "https://loveportofino.eu/en/news/a-rapallo-il-golf-scende-in-banchina-porto-riva-diventa-un-campo/",
+          "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
         },
         {
-          "p": "lovericcione",
-          "t": "Santa hats by the sea: 500 walk in Misano to support Caritas",
-          "s": "A successful debut for La Smaltìda: on 26 December more than 500 people walked along the Misano Adriatico seafront. Entry fees will go to the local Caritas centre.",
+          "p": "lovesanremo",
+          "t": "Paintbrush at the ready: De Martino fronts the Sanremo 2027 teaser",
+          "s": "In the promo for the 2027 Sanremo Festival, Stefano De Martino turns up in an unexpected role: a house painter.",
           "d": "2026-12-26",
-          "u": "https://lovericcione.eu/en/news/berretti-rossi-sul-mare-a-misano-in-500-camminano-per-la-caritas/",
-          "i": "https://lovericcione.eu/img/rc-misano.jpg"
+          "u": "https://lovesanremo.eu/en/news/pennello-in-mano-per-de-martino-il-festival-2027-si-annuncia-cosi/",
+          "i": "https://lovesanremo.eu/img/loc-sanremo.jpg"
         },
         {
           "p": "loveamalfi",
-          "t": "Christmas in Atrani: fireworks for the Calata della Stella",
-          "s": "On Christmas night the village next to Amalfi held the Calata della Stella, the \"Descent of the Star\", with a fireworks display.",
+          "t": "A Christmas Day surprise in Ravello",
+          "s": "On 25 December, Ravello on the Amalfi Coast received an unexpected visit after half a century. Details are not yet known.",
           "d": "2026-12-26",
-          "u": "https://loveamalfi.eu/en/news/atrani-fuochi-d-artificio-a-natale-con-la-calata-della-stella/",
-          "i": "https://loveamalfi.eu/img/hero-4.jpg"
+          "u": "https://loveamalfi.eu/en/news/a-ravello-un-natale-con-una-sorpresa-attesa-da-nessuno/",
+          "i": "https://loveamalfi.eu/img/loc-ravello.jpg"
         },
         {
           "p": "lovecapri",
-          "t": "New Year in Capri: Gianluigi Lembo reopens Anema e Core",
-          "s": "The Taverna Anema e Core is reopening for New Year as part of Capri, Hollywood. Gianluigi Lembo has chosen to work with Wonder Manage.",
+          "t": "Christmas traditions take the spotlight in a Capri Event TV special",
+          "s": "The programme \"Ma di cosa parliamo?\" has a special episode on Capri Event devoted to Christmas and tradition.",
           "d": "2026-12-26",
-          "u": "https://lovecapri.eu/en/news/capodanno-a-capri-l-anema-e-core-torna-ad-aprire-con-gianluigi-lembo/",
+          "u": "https://lovecapri.eu/en/news/capri-event-dedica-al-natale-un-appuntamento-speciale-di-ma-di-cosa-pa/",
           "i": "https://lovecapri.eu/img/loc-capri.jpg"
         },
         {
@@ -463,11 +497,11 @@
         },
         {
           "p": "lovesmeralda",
-          "t": "Gallura's protected waters could be set to grow",
-          "s": "An expansion of Gallura's two marine Special Protection Areas is on the horizon. Boundaries, timing and practical effects are not yet known.",
+          "t": "In La Maddalena, a garden where community takes root",
+          "s": "Pollice Verde is an inclusive vegetable garden designed to nurture independence and a sense of community.",
           "d": "2026-12-26",
-          "u": "https://lovesmeralda.eu/en/news/mare-di-gallura-si-va-verso-una-tutela-piu-estesa/",
-          "i": "https://lovesmeralda.eu/img/hero-1.jpg"
+          "u": "https://lovesmeralda.eu/en/news/a-la-maddalena-un-orto-che-coltiva-inclusione/",
+          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
         },
         {
           "p": "lovecortina",
@@ -476,14 +510,6 @@
           "d": "2026-12-26",
           "u": "https://lovecortina.eu/en/news/il-mito-di-maranello-si-racconta-a-cortina-con-tommaso-ebhardt/",
           "i": "https://lovecortina.eu/img/loc-cortina.jpg"
-        },
-        {
-          "p": "lovecampiglio",
-          "t": "Christmas in Campiglio: après ski volume comes under scrutiny",
-          "s": "Loud music and après ski are subject to checks in Madonna di Campiglio over the Christmas holidays. The issue is how to balance celebration with peace and quiet.",
-          "d": "2026-12-26",
-          "u": "https://lovecampiglio.eu/en/news/natale-a-campiglio-sotto-osservazione-il-volume-dell-apres-ski/",
-          "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
         },
         {
           "p": "lovecervinia",
@@ -495,44 +521,76 @@
         },
         {
           "p": "lovetenerife",
-          "t": "Santa Cruz backs the boats at Las Teresitas, pointing to history",
-          "s": "Santa Cruz de Tenerife city council wants the boats to stay at Las Teresitas beach and is making its case on historical grounds.",
+          "t": "World Cup trophy heads to Tenerife: what to check before you go",
+          "s": "The trophy is coming to the island and visitors will be able to see it. Check the venue, opening hours and final day before setting off.",
           "d": "2026-12-26",
-          "u": "https://lovetenerife.eu/news/las-teresitas-santa-cruz-si-schiera-per-le-barche-e-richiama-la-storia/",
-          "i": "https://lovetenerife.eu/img/loc-santacruz.jpg"
-        },
-        {
-          "p": "loveformentera",
-          "t": "Toys for a good cause: Formentera reaches its 16th collection drive",
-          "s": "The island has its 16th charity toy collection campaign. Check drop-off points, deadlines and conditions before taking part.",
-          "d": "2026-12-26",
-          "u": "https://loveformentera.eu/news/giocattoli-solidali-a-formentera-l-iniziativa-e-alla-sedicesima-edizio/",
-          "i": "https://loveformentera.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "lovemykonos",
-          "t": "Naguib Sawiris backs a 100 million euro luxury hospitality venture on Mykonos",
-          "s": "The Egyptian investor is linked to a 100 million euro project bringing a new international luxury hospitality brand to the island.",
-          "d": "2026-12-26",
-          "u": "https://lovemykonos.eu/news/mykonos-naguib-sawiris-punta-sull-alta-ospitalita-con-100-milioni-di-e/",
-          "i": "https://lovemykonos.eu/img/hero-1.jpg"
+          "u": "https://lovetenerife.eu/news/tenerife-accoglie-la-coppa-del-mondo-cosa-controllare-prima-della-visi/",
+          "i": "https://lovetenerife.eu/img/hero-1.jpg"
         }
       ],
       "el": [
         {
           "p": "lovegarda",
-          "t": "Driving on Sunday 27 December: roadworks to know about in Lonato, Dro and Malcesine",
-          "s": "Road closures in Lonato del Garda and Dro, no alternating traffic in Malcesine on Sundays. Works also in Bussolengo.",
-          "d": "2026-12-26",
-          "u": "https://lovegarda.eu/en/news/domenica-27-dicembre-al-volante-i-cantieri-da-conoscere-tra-lonato-dro/",
-          "i": "https://lovegarda.eu/img/hero-3.jpg"
+          "t": "New Year's Eve in Riva: an open-air dance floor in the town centre",
+          "s": "On Thursday 31 December, Radio VivaFm DJs play from 10.30 pm in Piazza Garibaldi and Piazza Battisti to welcome 2027.",
+          "d": "2026-12-27",
+          "u": "https://lovegarda.eu/en/news/san-silvestro-a-riva-il-centro-diventa-una-pista-da-ballo/",
+          "i": "https://lovegarda.eu/img/sp-riva.jpg"
+        },
+        {
+          "p": "loveportofino",
+          "t": "From Camogli to Genoa's old town: a fresh start for fishermen on Via di Ravecca",
+          "s": "Fishermen from Camogli are coming to Via di Ravecca in Genoa and see the move as a new beginning.",
+          "d": "2026-12-27",
+          "u": "https://loveportofino.eu/en/news/da-camogli-al-centro-di-genova-i-pescatori-ripartono-da-via-di-ravecca/",
+          "i": "https://loveportofino.eu/img/hero-2.jpg"
+        },
+        {
+          "p": "lovericcione",
+          "t": "Seaside on the slopes: Riccione advertises in the Dolomites until April",
+          "s": "Riccione has renewed its partnership with the Folgarida Marilleva lift company: the beach town appears in the mountains in winter, and the mountains come to the coast in summer.",
+          "d": "2026-12-27",
+          "u": "https://lovericcione.eu/en/news/riccione-si-mostra-agli-sciatori-spot-sulle-piste-fino-ad-aprile/",
+          "i": "https://lovericcione.eu/img/hero-3.jpg"
+        },
+        {
+          "p": "lovecapri",
+          "t": "Lights, camera, Capri: Capri-Hollywood puts film back in focus",
+          "s": "Cinema is back in the spotlight on Capri with Capri-Hollywood, turning attention to the island in late December.",
+          "d": "2026-12-27",
+          "u": "https://lovecapri.eu/en/news/ciak-sull-isola-con-capri-hollywood-torna-il-grande-schermo/",
+          "i": "https://lovecapri.eu/img/loc-capri.jpg"
+        },
+        {
+          "p": "lovesmeralda",
+          "t": "Luminance on the Costa Smeralda: a sea giant with its own cinema",
+          "s": "A Ukrainian tycoon's superyacht, valued at 500 million euros, is on the Costa Smeralda. Its features include a helipad and a cinema.",
+          "d": "2026-12-27",
+          "u": "https://lovesmeralda.eu/en/news/in-costa-smeralda-spicca-luminance-il-gigante-del-mare-con-cinema-a-bo/",
+          "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
+        },
+        {
+          "p": "lovecampiglio",
+          "t": "Al-B.Band to play Piano 54 in Madonna di Campiglio on 30 December",
+          "s": "On the day before New Year's Eve, Piano 54 in Madonna di Campiglio will feature music from the Al-B.Band.",
+          "d": "2026-12-27",
+          "u": "https://lovecampiglio.eu/en/news/campiglio-il-30-dicembre-si-ascolta-la-al-b-band-al-piano-54/",
+          "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "From the bar table to school: keeping Formentera's card games alive",
+          "s": "The island's traditional card games are the focus of a revival that reaches from local bars into classrooms.",
+          "d": "2026-12-27",
+          "u": "https://loveformentera.eu/news/formentera-vuole-salvare-le-sue-carte-il-gioco-passa-dal-bar-alla-scuo/",
+          "i": "https://loveformentera.eu/img/hero-2.jpg"
         },
         {
           "p": "lovecomo",
-          "t": "Como old town: push your bike in several areas, with new signs due by June",
-          "s": "The city has approved 62,000 euros for new signs in the historic centre. Here is what visitors on bikes, scooters or in cars should know.",
+          "t": "Como to repair Via Santa Marta after flood damage",
+          "s": "A 155,000 euro project to restore the road, safety barriers and other damaged structures has been approved. Work is expected to last 72 days.",
           "d": "2026-12-26",
-          "u": "https://lovecomo.eu/en/news/como-in-centro-bici-a-mano-in-diverse-zone-i-nuovi-cartelli-previsti-e/",
+          "u": "https://lovecomo.eu/en/news/como-via-santa-marta-si-ricostruisce-dopo-l-esondazione/",
           "i": "https://lovecomo.eu/img/co-como.jpg"
         },
         {
@@ -552,28 +610,12 @@
           "i": "https://loveforte.eu/img/loc-pietrasanta.jpg"
         },
         {
-          "p": "loveportofino",
-          "t": "Golf on the quayside: Rapallo's Riva harbour to become a course",
-          "s": "Under the name \"Golf street\", Bena is set to turn Porto Riva in Rapallo into an unusual playing field.",
-          "d": "2026-12-26",
-          "u": "https://loveportofino.eu/en/news/a-rapallo-il-golf-scende-in-banchina-porto-riva-diventa-un-campo/",
-          "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
-        },
-        {
           "p": "lovesanremo",
-          "t": "Sanremo 77: early guessing begins for the Eurovision night",
-          "s": "Fans are already asking which leading artists could win the evening linked to Eurovision. For now, these are only predictions.",
+          "t": "Sanremo baseball: three youngsters keep training through winter",
+          "s": "Three prospects from Sanremo Baseball, the town's club, are already at work in Winter Camps.",
           "d": "2026-12-26",
-          "u": "https://lovesanremo.eu/en/news/sanremo-77-si-apre-il-toto-nomi-per-la-serata-eurovision/",
+          "u": "https://lovesanremo.eu/en/news/baseball-a-sanremo-tre-giovani-si-allenano-anche-d-inverno/",
           "i": "https://lovesanremo.eu/img/loc-sanremo.jpg"
-        },
-        {
-          "p": "lovericcione",
-          "t": "Painter, architect and friar: Cattolica rediscovers Cesare Pronti",
-          "s": "On Tuesday 29 December at 5 pm, the Santa Croce municipal gallery hosts a public talk on the Baroque artist born in Cattolica in 1626.",
-          "d": "2026-12-26",
-          "u": "https://lovericcione.eu/en/news/pittore-architetto-e-frate-cattolica-riscopre-cesare-pronti-a-400-anni/",
-          "i": "https://lovericcione.eu/img/rc-cattolica.jpg"
         },
         {
           "p": "lovelignano",
@@ -585,19 +627,11 @@
         },
         {
           "p": "loveamalfi",
-          "t": "Festive music in Ravello: concerts at the Auditorium",
-          "s": "Ravello is offering holiday season concerts at its Auditorium. Check the programme, times and admission details before you go.",
+          "t": "Strong gusts in Maiori bring plaster down on Corso Reginna",
+          "s": "High winds caused plaster to break away from a building on a central street in Maiori. Pedestrians should take care.",
           "d": "2026-12-26",
-          "u": "https://loveamalfi.eu/en/news/feste-in-musica-a-ravello-appuntamento-in-auditorium/",
-          "i": "https://loveamalfi.eu/img/loc-ravello.jpg"
-        },
-        {
-          "p": "lovecapri",
-          "t": "Christmas traditions take the spotlight in a Capri Event TV special",
-          "s": "The programme \"Ma di cosa parliamo?\" has a special episode on Capri Event devoted to Christmas and tradition.",
-          "d": "2026-12-26",
-          "u": "https://lovecapri.eu/en/news/capri-event-dedica-al-natale-un-appuntamento-speciale-di-ma-di-cosa-pa/",
-          "i": "https://lovecapri.eu/img/loc-capri.jpg"
+          "u": "https://loveamalfi.eu/en/news/vento-forte-a-maiori-cade-intonaco-da-un-edificio-in-corso-reginna/",
+          "i": "https://loveamalfi.eu/img/loc-maiori.jpg"
         },
         {
           "p": "lovesalento",
@@ -616,28 +650,12 @@
           "i": "https://lovetaormina.eu/img/hero-3.jpg"
         },
         {
-          "p": "lovesmeralda",
-          "t": "In La Maddalena, a garden where community takes root",
-          "s": "Pollice Verde is an inclusive vegetable garden designed to nurture independence and a sense of community.",
-          "d": "2026-12-26",
-          "u": "https://lovesmeralda.eu/en/news/a-la-maddalena-un-orto-che-coltiva-inclusione/",
-          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
-        },
-        {
           "p": "lovecortina",
           "t": "Titian's final creative fever takes the stage in his home town",
           "s": "\"La luce di Tiziano\" premieres on Tuesday 29 December at 9 pm at the Cos.Mo. Auditorium, combining theatre and original music. Admission is free.",
           "d": "2026-12-26",
           "u": "https://lovecortina.eu/en/news/a-pieve-di-cadore-il-teatro-racconta-l-ultima-notte-creativa-di-tizian/",
           "i": "https://lovecortina.eu/img/loc-sanvito.jpg"
-        },
-        {
-          "p": "lovecampiglio",
-          "t": "Sea and snow: Campiglio and Riccione stay partners",
-          "s": "The Madonna di Campiglio ski area and the seaside town of Riccione are continuing their tourism partnership.",
-          "d": "2026-12-26",
-          "u": "https://lovecampiglio.eu/en/news/mare-e-neve-continua-l-intesa-tra-campiglio-e-riccione/",
-          "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
         },
         {
           "p": "lovelivigno",
@@ -665,19 +683,11 @@
         },
         {
           "p": "lovetenerife",
-          "t": "Bernadette Gorman: many worlds and a heart set on Tenerife",
-          "s": "Three nationalities, four languages and a deep bond with the island help to define Bernadette Gorman.",
+          "t": "Santa Cruz throws an early New Year's Eve party for children this Sunday",
+          "s": "On Sunday 27 December, Tenerife's capital says an early goodbye to 2026 with its traditional New Year's Eve celebration for children.",
           "d": "2026-12-26",
-          "u": "https://lovetenerife.eu/news/bernadette-gorman-una-storia-tra-piu-mondi-con-tenerife-nel-cuore/",
-          "i": "https://lovetenerife.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "loveformentera",
-          "t": "Housing in Formentera and Ibiza: the crisis goes on",
-          "s": "The housing problem on both islands remains unresolved, with no sign of letting up.",
-          "d": "2026-12-26",
-          "u": "https://loveformentera.eu/news/casa-a-formentera-e-ibiza-l-emergenza-continua/",
-          "i": "https://loveformentera.eu/img/hero-3.jpg"
+          "u": "https://lovetenerife.eu/news/capodanno-dei-bambini-a-santa-cruz-domenica-si-festeggia-in-anticipo/",
+          "i": "https://lovetenerife.eu/img/loc-santacruz.jpg"
         },
         {
           "p": "lovemykonos",
@@ -704,19 +714,43 @@
           "i": "https://loveiseo.eu/img/is-franciacorta.jpg"
         },
         {
+          "p": "lovericcione",
+          "t": "Cattolica to monitor town centre access with electronic gates",
+          "s": "Cameras at five points in Cattolica will monitor entry to restricted traffic and pedestrian areas. Installation is expected in early 2027, followed by a trial period.",
+          "d": "2026-12-27",
+          "u": "https://lovericcione.eu/en/news/cattolica-accessi-al-centro-sotto-controllo-elettronico-cinque-varchi/",
+          "i": "https://lovericcione.eu/img/rc-cattolica.jpg"
+        },
+        {
+          "p": "lovecampiglio",
+          "t": "Old lift cabins find new jobs in Campiglio",
+          "s": "Retired ski lift cabins are being given new uses, as suites, restaurants or bus stops.",
+          "d": "2026-12-27",
+          "u": "https://lovecampiglio.eu/en/news/a-campiglio-le-vecchie-cabinovie-cambiano-mestiere/",
+          "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Ibiza ferries: Formentera wants secure travel for residents",
+          "s": "The island is calling for changes to sea links with Ibiza so that people living on Formentera can rely on being able to travel.",
+          "d": "2026-12-27",
+          "u": "https://loveformentera.eu/news/traghetti-per-ibiza-formentera-vuole-garanzie-per-i-residenti/",
+          "i": "https://loveformentera.eu/img/hero-1.jpg"
+        },
+        {
           "p": "lovegarda",
-          "t": "Poems or a novel in your drawer? Desenzano writing contest open until 31 January",
-          "s": "Four categories, a free theme and a prize for young writers: entries close on 31 January 2027.",
+          "t": "Driving on Sunday 27 December: roadworks to know about in Lonato, Dro and Malcesine",
+          "s": "Road closures in Lonato del Garda and Dro, no alternating traffic in Malcesine on Sundays. Works also in Bussolengo.",
           "d": "2026-12-26",
-          "u": "https://lovegarda.eu/en/news/poesie-e-romanzi-nel-cassetto-a-desenzano-c-e-un-concorso-aperto-fino/",
-          "i": "https://lovegarda.eu/img/news-desenzano.jpg"
+          "u": "https://lovegarda.eu/en/news/domenica-27-dicembre-al-volante-i-cantieri-da-conoscere-tra-lonato-dro/",
+          "i": "https://lovegarda.eu/img/hero-3.jpg"
         },
         {
           "p": "lovecomo",
-          "t": "Como's Sinigaglia swimming pool will stay open in January 2027",
-          "s": "The city has extended the current operator's mandate by one month while the tender for a new one is completed, avoiding a temporary closure.",
+          "t": "Como old town: new rules for bikes and deliveries expected in June",
+          "s": "The city has set aside 62,000 euros for new signs in the restricted traffic zone. The bans and time slots will apply only once signage is in place, expected in June 2027.",
           "d": "2026-12-26",
-          "u": "https://lovecomo.eu/en/news/como-la-piscina-sinigaglia-resta-aperta-anche-a-gennaio-2027/",
+          "u": "https://lovecomo.eu/en/news/como-in-centro-storico-le-nuove-regole-per-bici-e-consegne-arriveranno/",
           "i": "https://lovecomo.eu/img/co-como.jpg"
         },
         {
@@ -737,34 +771,34 @@
         },
         {
           "p": "loveportofino",
-          "t": "Christmas in Santa Margherita Ligure: shows, an Elf and home visits",
-          "s": "Shows, musicals, the Great Elf and a Santa who comes to your home: this is the festive season in Santa Margherita Ligure.",
+          "t": "Golf on the quayside: Rapallo's Riva harbour to become a course",
+          "s": "Under the name \"Golf street\", Bena is set to turn Porto Riva in Rapallo into an unusual playing field.",
           "d": "2026-12-26",
-          "u": "https://loveportofino.eu/en/news/santa-margherita-ligure-un-natale-tra-palco-elfi-e-visite-a-domicilio/",
-          "i": "https://loveportofino.eu/img/hero-4.jpg"
+          "u": "https://loveportofino.eu/en/news/a-rapallo-il-golf-scende-in-banchina-porto-riva-diventa-un-campo/",
+          "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
         },
         {
-          "p": "lovericcione",
-          "t": "Santa hats by the sea: 500 walk in Misano to support Caritas",
-          "s": "A successful debut for La Smaltìda: on 26 December more than 500 people walked along the Misano Adriatico seafront. Entry fees will go to the local Caritas centre.",
+          "p": "lovesanremo",
+          "t": "Paintbrush at the ready: De Martino fronts the Sanremo 2027 teaser",
+          "s": "In the promo for the 2027 Sanremo Festival, Stefano De Martino turns up in an unexpected role: a house painter.",
           "d": "2026-12-26",
-          "u": "https://lovericcione.eu/en/news/berretti-rossi-sul-mare-a-misano-in-500-camminano-per-la-caritas/",
-          "i": "https://lovericcione.eu/img/rc-misano.jpg"
+          "u": "https://lovesanremo.eu/en/news/pennello-in-mano-per-de-martino-il-festival-2027-si-annuncia-cosi/",
+          "i": "https://lovesanremo.eu/img/loc-sanremo.jpg"
         },
         {
           "p": "loveamalfi",
-          "t": "Christmas in Atrani: fireworks for the Calata della Stella",
-          "s": "On Christmas night the village next to Amalfi held the Calata della Stella, the \"Descent of the Star\", with a fireworks display.",
+          "t": "A Christmas Day surprise in Ravello",
+          "s": "On 25 December, Ravello on the Amalfi Coast received an unexpected visit after half a century. Details are not yet known.",
           "d": "2026-12-26",
-          "u": "https://loveamalfi.eu/en/news/atrani-fuochi-d-artificio-a-natale-con-la-calata-della-stella/",
-          "i": "https://loveamalfi.eu/img/hero-4.jpg"
+          "u": "https://loveamalfi.eu/en/news/a-ravello-un-natale-con-una-sorpresa-attesa-da-nessuno/",
+          "i": "https://loveamalfi.eu/img/loc-ravello.jpg"
         },
         {
           "p": "lovecapri",
-          "t": "New Year in Capri: Gianluigi Lembo reopens Anema e Core",
-          "s": "The Taverna Anema e Core is reopening for New Year as part of Capri, Hollywood. Gianluigi Lembo has chosen to work with Wonder Manage.",
+          "t": "Christmas traditions take the spotlight in a Capri Event TV special",
+          "s": "The programme \"Ma di cosa parliamo?\" has a special episode on Capri Event devoted to Christmas and tradition.",
           "d": "2026-12-26",
-          "u": "https://lovecapri.eu/en/news/capodanno-a-capri-l-anema-e-core-torna-ad-aprire-con-gianluigi-lembo/",
+          "u": "https://lovecapri.eu/en/news/capri-event-dedica-al-natale-un-appuntamento-speciale-di-ma-di-cosa-pa/",
           "i": "https://lovecapri.eu/img/loc-capri.jpg"
         },
         {
@@ -785,11 +819,11 @@
         },
         {
           "p": "lovesmeralda",
-          "t": "Gallura's protected waters could be set to grow",
-          "s": "An expansion of Gallura's two marine Special Protection Areas is on the horizon. Boundaries, timing and practical effects are not yet known.",
+          "t": "In La Maddalena, a garden where community takes root",
+          "s": "Pollice Verde is an inclusive vegetable garden designed to nurture independence and a sense of community.",
           "d": "2026-12-26",
-          "u": "https://lovesmeralda.eu/en/news/mare-di-gallura-si-va-verso-una-tutela-piu-estesa/",
-          "i": "https://lovesmeralda.eu/img/hero-1.jpg"
+          "u": "https://lovesmeralda.eu/en/news/a-la-maddalena-un-orto-che-coltiva-inclusione/",
+          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
         },
         {
           "p": "lovecortina",
@@ -798,14 +832,6 @@
           "d": "2026-12-26",
           "u": "https://lovecortina.eu/en/news/il-mito-di-maranello-si-racconta-a-cortina-con-tommaso-ebhardt/",
           "i": "https://lovecortina.eu/img/loc-cortina.jpg"
-        },
-        {
-          "p": "lovecampiglio",
-          "t": "Christmas in Campiglio: après ski volume comes under scrutiny",
-          "s": "Loud music and après ski are subject to checks in Madonna di Campiglio over the Christmas holidays. The issue is how to balance celebration with peace and quiet.",
-          "d": "2026-12-26",
-          "u": "https://lovecampiglio.eu/en/news/natale-a-campiglio-sotto-osservazione-il-volume-dell-apres-ski/",
-          "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
         },
         {
           "p": "lovecervinia",
@@ -817,44 +843,76 @@
         },
         {
           "p": "lovetenerife",
-          "t": "Santa Cruz backs the boats at Las Teresitas, pointing to history",
-          "s": "Santa Cruz de Tenerife city council wants the boats to stay at Las Teresitas beach and is making its case on historical grounds.",
+          "t": "World Cup trophy heads to Tenerife: what to check before you go",
+          "s": "The trophy is coming to the island and visitors will be able to see it. Check the venue, opening hours and final day before setting off.",
           "d": "2026-12-26",
-          "u": "https://lovetenerife.eu/news/las-teresitas-santa-cruz-si-schiera-per-le-barche-e-richiama-la-storia/",
-          "i": "https://lovetenerife.eu/img/loc-santacruz.jpg"
-        },
-        {
-          "p": "loveformentera",
-          "t": "Toys for a good cause: Formentera reaches its 16th collection drive",
-          "s": "The island has its 16th charity toy collection campaign. Check drop-off points, deadlines and conditions before taking part.",
-          "d": "2026-12-26",
-          "u": "https://loveformentera.eu/news/giocattoli-solidali-a-formentera-l-iniziativa-e-alla-sedicesima-edizio/",
-          "i": "https://loveformentera.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "lovemykonos",
-          "t": "Ο Ναγκίμπ Σαουίρις ποντάρει 100 εκατ. ευρώ στην πολυτελή φιλοξενία της Μυκόνου",
-          "s": "Ο Αιγύπτιος επενδυτής συνδέεται με σχέδιο 100 εκατομμυρίων ευρώ που φέρνει στο νησί ένα νέο διεθνές όνομα στον χώρο της πολυτελούς διαμονής.",
-          "d": "2026-12-26",
-          "u": "https://lovemykonos.eu/el/nea/mykonos-naguib-sawiris-punta-sull-alta-ospitalita-con-100-milioni-di-e/",
-          "i": "https://lovemykonos.eu/img/hero-1.jpg"
+          "u": "https://lovetenerife.eu/news/tenerife-accoglie-la-coppa-del-mondo-cosa-controllare-prima-della-visi/",
+          "i": "https://lovetenerife.eu/img/hero-1.jpg"
         }
       ],
       "it": [
         {
           "p": "lovegarda",
-          "t": "Domenica 27 dicembre al volante: i cantieri da conoscere tra Lonato, Dro e Malcesine",
-          "s": "Strade chiuse a Lonato del Garda e Dro, nessun senso unico alternato a Malcesine di domenica. Lavori anche a Bussolengo.",
-          "d": "2026-12-26",
-          "u": "https://lovegarda.eu/notizie/domenica-27-dicembre-al-volante-i-cantieri-da-conoscere-tra-lonato-dro/",
-          "i": "https://lovegarda.eu/img/hero-3.jpg"
+          "t": "San Silvestro a Riva: il centro diventa una pista da ballo",
+          "s": "Giovedì 31 dicembre, dalle 22.30, DJ set di Radio VivaFm in piazza Garibaldi e piazza Battisti per salutare il 2027.",
+          "d": "2026-12-27",
+          "u": "https://lovegarda.eu/notizie/san-silvestro-a-riva-il-centro-diventa-una-pista-da-ballo/",
+          "i": "https://lovegarda.eu/img/sp-riva.jpg"
+        },
+        {
+          "p": "loveportofino",
+          "t": "Da Camogli al centro di Genova: i pescatori ripartono da via di Ravecca",
+          "s": "I pescatori di Camogli arrivano in via di Ravecca, a Genova, e vivono questo passo come un nuovo inizio.",
+          "d": "2026-12-27",
+          "u": "https://loveportofino.eu/notizie/da-camogli-al-centro-di-genova-i-pescatori-ripartono-da-via-di-ravecca/",
+          "i": "https://loveportofino.eu/img/hero-2.jpg"
+        },
+        {
+          "p": "lovericcione",
+          "t": "Riccione si mostra agli sciatori: spot sulle piste fino ad aprile",
+          "s": "Il Comune rinnova l'intesa con Funivie Folgarida Marilleva: la città si promuove in Trentino in inverno e le Dolomiti di Brenta arrivano in Riviera d'estate.",
+          "d": "2026-12-27",
+          "u": "https://lovericcione.eu/notizie/riccione-si-mostra-agli-sciatori-spot-sulle-piste-fino-ad-aprile/",
+          "i": "https://lovericcione.eu/img/hero-3.jpg"
+        },
+        {
+          "p": "lovecapri",
+          "t": "Ciak sull'isola: con Capri-Hollywood torna il grande schermo",
+          "s": "Capri torna a parlare di cinema con Capri-Hollywood. Un appuntamento che riporta l'attenzione sull'isola a fine dicembre.",
+          "d": "2026-12-27",
+          "u": "https://lovecapri.eu/notizie/ciak-sull-isola-con-capri-hollywood-torna-il-grande-schermo/",
+          "i": "https://lovecapri.eu/img/loc-capri.jpg"
+        },
+        {
+          "p": "lovesmeralda",
+          "t": "In Costa Smeralda spicca Luminance, il gigante del mare con cinema a bordo",
+          "s": "Il super yacht di un magnate ucraino, valutato 500 milioni di euro, è in Costa Smeralda. Tra le dotazioni ci sono un eliporto e un cinema.",
+          "d": "2026-12-27",
+          "u": "https://lovesmeralda.eu/notizie/in-costa-smeralda-spicca-luminance-il-gigante-del-mare-con-cinema-a-bo/",
+          "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
+        },
+        {
+          "p": "lovecampiglio",
+          "t": "Campiglio, il 30 dicembre si ascolta la Al-B.Band al Piano 54",
+          "s": "Alla vigilia di San Silvestro la musica della Al-B.Band è in programma al Piano 54 di Madonna di Campiglio.",
+          "d": "2026-12-27",
+          "u": "https://lovecampiglio.eu/notizie/campiglio-il-30-dicembre-si-ascolta-la-al-b-band-al-piano-54/",
+          "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Formentera vuole salvare le sue carte: il gioco passa dal bar alla scuola",
+          "s": "I giochi di carte tradizionali dell'isola sono al centro di un recupero che dai bar arriva fino alle aule.",
+          "d": "2026-12-27",
+          "u": "https://loveformentera.eu/it/notizie/formentera-vuole-salvare-le-sue-carte-il-gioco-passa-dal-bar-alla-scuo/",
+          "i": "https://loveformentera.eu/img/hero-2.jpg"
         },
         {
           "p": "lovecomo",
-          "t": "Como, in centro bici a mano in diverse zone: i nuovi cartelli previsti entro giugno",
-          "s": "Approvato il progetto da 62.000 euro per la segnaletica nella città murata. Ecco cosa deve sapere chi visita Como in bici, in monopattino o in auto.",
+          "t": "Como, via Santa Marta si ricostruisce dopo l'esondazione",
+          "s": "Approvato il progetto da 155mila euro per ripristinare strada, barriere e strutture danneggiate. Il cantiere dovrebbe durare 72 giorni.",
           "d": "2026-12-26",
-          "u": "https://lovecomo.eu/notizie/como-in-centro-bici-a-mano-in-diverse-zone-i-nuovi-cartelli-previsti-e/",
+          "u": "https://lovecomo.eu/notizie/como-via-santa-marta-si-ricostruisce-dopo-l-esondazione/",
           "i": "https://lovecomo.eu/img/co-como.jpg"
         },
         {
@@ -874,28 +932,12 @@
           "i": "https://loveforte.eu/img/loc-pietrasanta.jpg"
         },
         {
-          "p": "loveportofino",
-          "t": "A Rapallo il golf scende in banchina: porto Riva diventa un campo",
-          "s": "Con \"Golf street\" il porto Riva di Rapallo si prepara a trasformarsi in un insolito terreno di gioco, per iniziativa di Bena.",
-          "d": "2026-12-26",
-          "u": "https://loveportofino.eu/notizie/a-rapallo-il-golf-scende-in-banchina-porto-riva-diventa-un-campo/",
-          "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
-        },
-        {
           "p": "lovesanremo",
-          "t": "Sanremo 77, si apre il toto nomi per la serata Eurovision",
-          "s": "Si parla già dei Big che potrebbero imporsi nella serata legata all'Eurovision. Per ora sono solo pronostici.",
+          "t": "Baseball a Sanremo, tre giovani si allenano anche d'inverno",
+          "s": "Tre promesse del Sanremo Baseball sono già impegnate nei Winter Camp, gli allenamenti della stagione fredda.",
           "d": "2026-12-26",
-          "u": "https://lovesanremo.eu/notizie/sanremo-77-si-apre-il-toto-nomi-per-la-serata-eurovision/",
+          "u": "https://lovesanremo.eu/notizie/baseball-a-sanremo-tre-giovani-si-allenano-anche-d-inverno/",
           "i": "https://lovesanremo.eu/img/loc-sanremo.jpg"
-        },
-        {
-          "p": "lovericcione",
-          "t": "Pittore, architetto e frate: Cattolica riscopre Cesare Pronti a 400 anni dalla nascita",
-          "s": "Martedì 29 dicembre alle 17 la Galleria Comunale Santa Croce ospita un incontro pubblico sull'artista barocco nato a Cattolica nel 1626.",
-          "d": "2026-12-26",
-          "u": "https://lovericcione.eu/notizie/pittore-architetto-e-frate-cattolica-riscopre-cesare-pronti-a-400-anni/",
-          "i": "https://lovericcione.eu/img/rc-cattolica.jpg"
         },
         {
           "p": "lovelignano",
@@ -907,19 +949,11 @@
         },
         {
           "p": "loveamalfi",
-          "t": "Feste in musica a Ravello: appuntamento in Auditorium",
-          "s": "Ravello propone concerti per il periodo festivo nel suo Auditorium. Prima di andare, conviene verificare programma, orari e modalità di accesso.",
+          "t": "Vento forte a Maiori, cade intonaco da un edificio in Corso Reginna",
+          "s": "Le raffiche hanno provocato il distacco di parte dell'intonaco di un palazzo nella strada centrale di Maiori. Prudenza per chi passa a piedi.",
           "d": "2026-12-26",
-          "u": "https://loveamalfi.eu/notizie/feste-in-musica-a-ravello-appuntamento-in-auditorium/",
-          "i": "https://loveamalfi.eu/img/loc-ravello.jpg"
-        },
-        {
-          "p": "lovecapri",
-          "t": "Capri Event dedica al Natale un appuntamento speciale di \"Ma di cosa parliamo?\"",
-          "s": "Il programma \"Ma di cosa parliamo?\" propone su Capri Event una puntata speciale che ha per temi il Natale e la tradizione.",
-          "d": "2026-12-26",
-          "u": "https://lovecapri.eu/notizie/capri-event-dedica-al-natale-un-appuntamento-speciale-di-ma-di-cosa-pa/",
-          "i": "https://lovecapri.eu/img/loc-capri.jpg"
+          "u": "https://loveamalfi.eu/notizie/vento-forte-a-maiori-cade-intonaco-da-un-edificio-in-corso-reginna/",
+          "i": "https://loveamalfi.eu/img/loc-maiori.jpg"
         },
         {
           "p": "lovesalento",
@@ -938,28 +972,12 @@
           "i": "https://lovetaormina.eu/img/hero-3.jpg"
         },
         {
-          "p": "lovesmeralda",
-          "t": "A La Maddalena un orto che coltiva inclusione",
-          "s": "Si chiama Pollice Verde ed è un orto inclusivo che punta a far crescere l'autonomia e il senso di comunità.",
-          "d": "2026-12-26",
-          "u": "https://lovesmeralda.eu/notizie/a-la-maddalena-un-orto-che-coltiva-inclusione/",
-          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
-        },
-        {
           "p": "lovecortina",
           "t": "A Pieve di Cadore il teatro racconta l'ultima notte creativa di Tiziano",
           "s": "Martedì 29 dicembre alle 21 debutta all'Auditorium Cos.Mo. \"La luce di Tiziano\", tra teatro e musica originale. L'ingresso è libero.",
           "d": "2026-12-26",
           "u": "https://lovecortina.eu/notizie/a-pieve-di-cadore-il-teatro-racconta-l-ultima-notte-creativa-di-tizian/",
           "i": "https://lovecortina.eu/img/loc-sanvito.jpg"
-        },
-        {
-          "p": "lovecampiglio",
-          "t": "Mare e neve: continua l'intesa tra Campiglio e Riccione",
-          "s": "La SkiArea Madonna di Campiglio e Riccione confermano la loro collaborazione in campo turistico.",
-          "d": "2026-12-26",
-          "u": "https://lovecampiglio.eu/notizie/mare-e-neve-continua-l-intesa-tra-campiglio-e-riccione/",
-          "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
         },
         {
           "p": "lovelivigno",
@@ -987,19 +1005,11 @@
         },
         {
           "p": "lovetenerife",
-          "t": "Bernadette Gorman, una storia tra più mondi con Tenerife nel cuore",
-          "s": "Tre nazionalità, quattro lingue e un forte legame con l'isola: sono i tratti che raccontano Bernadette Gorman.",
+          "t": "Capodanno dei bambini a Santa Cruz: domenica si festeggia in anticipo",
+          "s": "Domenica 27 dicembre la capitale di Tenerife saluta il 2026 in anticipo con il tradizionale Capodanno dedicato ai più piccoli.",
           "d": "2026-12-26",
-          "u": "https://lovetenerife.eu/it/notizie/bernadette-gorman-una-storia-tra-piu-mondi-con-tenerife-nel-cuore/",
-          "i": "https://lovetenerife.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "loveformentera",
-          "t": "Casa a Formentera e Ibiza, l'emergenza continua",
-          "s": "Il problema abitativo resta aperto sulle due isole, senza segnali di tregua.",
-          "d": "2026-12-26",
-          "u": "https://loveformentera.eu/it/notizie/casa-a-formentera-e-ibiza-l-emergenza-continua/",
-          "i": "https://loveformentera.eu/img/hero-3.jpg"
+          "u": "https://lovetenerife.eu/it/notizie/capodanno-dei-bambini-a-santa-cruz-domenica-si-festeggia-in-anticipo/",
+          "i": "https://lovetenerife.eu/img/loc-santacruz.jpg"
         },
         {
           "p": "lovemykonos",
@@ -1026,19 +1036,43 @@
           "i": "https://loveiseo.eu/img/is-franciacorta.jpg"
         },
         {
+          "p": "lovericcione",
+          "t": "Cattolica, accessi al centro sotto controllo elettronico: cinque varchi in arrivo",
+          "s": "Telecamere in cinque punti del centro di Cattolica per le zone a traffico limitato e pedonali. Installazione prevista nei primi mesi del 2027, poi la fase di prova.",
+          "d": "2026-12-27",
+          "u": "https://lovericcione.eu/notizie/cattolica-accessi-al-centro-sotto-controllo-elettronico-cinque-varchi/",
+          "i": "https://lovericcione.eu/img/rc-cattolica.jpg"
+        },
+        {
+          "p": "lovecampiglio",
+          "t": "A Campiglio le vecchie cabinovie cambiano mestiere",
+          "s": "Le cabine dismesse degli impianti di risalita trovano nuovi usi: possono diventare suite, spazi per la ristorazione o fermate dell'autobus.",
+          "d": "2026-12-27",
+          "u": "https://lovecampiglio.eu/notizie/a-campiglio-le-vecchie-cabinovie-cambiano-mestiere/",
+          "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Traghetti per Ibiza, Formentera vuole garanzie per i residenti",
+          "s": "L'isola chiede di modificare i collegamenti via mare con Ibiza, perché chi vive a Formentera possa contare sui propri spostamenti.",
+          "d": "2026-12-27",
+          "u": "https://loveformentera.eu/it/notizie/traghetti-per-ibiza-formentera-vuole-garanzie-per-i-residenti/",
+          "i": "https://loveformentera.eu/img/hero-1.jpg"
+        },
+        {
           "p": "lovegarda",
-          "t": "Poesie e romanzi nel cassetto? A Desenzano c'è un concorso aperto fino al 31 gennaio",
-          "s": "Quattro sezioni, tema libero e un premio per i più giovani: le iscrizioni a «Il cassetto delle cose perdute» chiudono il 31 gennaio 2027.",
+          "t": "Domenica 27 dicembre al volante: i cantieri da conoscere tra Lonato, Dro e Malcesine",
+          "s": "Strade chiuse a Lonato del Garda e Dro, nessun senso unico alternato a Malcesine di domenica. Lavori anche a Bussolengo.",
           "d": "2026-12-26",
-          "u": "https://lovegarda.eu/notizie/poesie-e-romanzi-nel-cassetto-a-desenzano-c-e-un-concorso-aperto-fino/",
-          "i": "https://lovegarda.eu/img/news-desenzano.jpg"
+          "u": "https://lovegarda.eu/notizie/domenica-27-dicembre-al-volante-i-cantieri-da-conoscere-tra-lonato-dro/",
+          "i": "https://lovegarda.eu/img/hero-3.jpg"
         },
         {
           "p": "lovecomo",
-          "t": "Como, la piscina Sinigaglia resta aperta anche a gennaio 2027",
-          "s": "Il Comune proroga di un mese la gestione a Como Servizi Urbani mentre si completa la gara per il nuovo concessionario. Evitato il rischio di chiusura.",
+          "t": "Como, in centro storico le nuove regole per bici e consegne arriveranno a giugno",
+          "s": "Il Comune stanzia 62mila euro per la nuova segnaletica della ZTL. Divieti e orari scatteranno solo a cartelli installati, previsti per giugno 2027.",
           "d": "2026-12-26",
-          "u": "https://lovecomo.eu/notizie/como-la-piscina-sinigaglia-resta-aperta-anche-a-gennaio-2027/",
+          "u": "https://lovecomo.eu/notizie/como-in-centro-storico-le-nuove-regole-per-bici-e-consegne-arriveranno/",
           "i": "https://lovecomo.eu/img/co-como.jpg"
         },
         {
@@ -1059,34 +1093,34 @@
         },
         {
           "p": "loveportofino",
-          "t": "Santa Margherita Ligure, un Natale tra palco, Elfi e visite a domicilio",
-          "s": "Spettacoli, musical, il Grande Elfo e Babbo Natale che arriva a casa: ecco gli ingredienti delle feste a Santa Margherita Ligure.",
+          "t": "A Rapallo il golf scende in banchina: porto Riva diventa un campo",
+          "s": "Con \"Golf street\" il porto Riva di Rapallo si prepara a trasformarsi in un insolito terreno di gioco, per iniziativa di Bena.",
           "d": "2026-12-26",
-          "u": "https://loveportofino.eu/notizie/santa-margherita-ligure-un-natale-tra-palco-elfi-e-visite-a-domicilio/",
-          "i": "https://loveportofino.eu/img/hero-4.jpg"
+          "u": "https://loveportofino.eu/notizie/a-rapallo-il-golf-scende-in-banchina-porto-riva-diventa-un-campo/",
+          "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
         },
         {
-          "p": "lovericcione",
-          "t": "Berretti rossi sul mare: a Misano in 500 camminano per la Caritas",
-          "s": "Debutto riuscito per La Smaltìda: il 26 dicembre oltre 500 persone hanno percorso il lungomare di Misano Adriatico. Le quote di iscrizione vanno alla Caritas locale.",
+          "p": "lovesanremo",
+          "t": "Pennello in mano per De Martino: il Festival 2027 si annuncia così",
+          "s": "Nello spot che promuove Sanremo 2027, Stefano De Martino si presenta nelle vesti insolite di un imbianchino.",
           "d": "2026-12-26",
-          "u": "https://lovericcione.eu/notizie/berretti-rossi-sul-mare-a-misano-in-500-camminano-per-la-caritas/",
-          "i": "https://lovericcione.eu/img/rc-misano.jpg"
+          "u": "https://lovesanremo.eu/notizie/pennello-in-mano-per-de-martino-il-festival-2027-si-annuncia-cosi/",
+          "i": "https://lovesanremo.eu/img/loc-sanremo.jpg"
         },
         {
           "p": "loveamalfi",
-          "t": "Atrani, fuochi d'artificio a Natale con la Calata della Stella",
-          "s": "La notte di Natale il borgo accanto ad Amalfi si è acceso con la Calata della Stella e uno spettacolo pirotecnico.",
+          "t": "A Ravello un Natale con una sorpresa attesa da nessuno",
+          "s": "Il 25 dicembre la città ha accolto una visita inattesa, che arriva a distanza di cinquant'anni. I dettagli non sono ancora noti.",
           "d": "2026-12-26",
-          "u": "https://loveamalfi.eu/notizie/atrani-fuochi-d-artificio-a-natale-con-la-calata-della-stella/",
-          "i": "https://loveamalfi.eu/img/hero-4.jpg"
+          "u": "https://loveamalfi.eu/notizie/a-ravello-un-natale-con-una-sorpresa-attesa-da-nessuno/",
+          "i": "https://loveamalfi.eu/img/loc-ravello.jpg"
         },
         {
           "p": "lovecapri",
-          "t": "Capodanno a Capri, l'Anema e Core torna ad aprire con Gianluigi Lembo",
-          "s": "La Taverna Anema e Core riapre per il Capodanno nell'ambito di Capri, Hollywood. Gianluigi Lembo ha scelto di affidarsi a Wonder Manage.",
+          "t": "Capri Event dedica al Natale un appuntamento speciale di \"Ma di cosa parliamo?\"",
+          "s": "Il programma \"Ma di cosa parliamo?\" propone su Capri Event una puntata speciale che ha per temi il Natale e la tradizione.",
           "d": "2026-12-26",
-          "u": "https://lovecapri.eu/notizie/capodanno-a-capri-l-anema-e-core-torna-ad-aprire-con-gianluigi-lembo/",
+          "u": "https://lovecapri.eu/notizie/capri-event-dedica-al-natale-un-appuntamento-speciale-di-ma-di-cosa-pa/",
           "i": "https://lovecapri.eu/img/loc-capri.jpg"
         },
         {
@@ -1107,11 +1141,11 @@
         },
         {
           "p": "lovesmeralda",
-          "t": "Mare di Gallura, si va verso una tutela più estesa",
-          "s": "Si prospetta un ampliamento delle due zone marine di protezione speciale in Gallura. Restano da conoscere confini, tempi ed effetti concreti.",
+          "t": "A La Maddalena un orto che coltiva inclusione",
+          "s": "Si chiama Pollice Verde ed è un orto inclusivo che punta a far crescere l'autonomia e il senso di comunità.",
           "d": "2026-12-26",
-          "u": "https://lovesmeralda.eu/notizie/mare-di-gallura-si-va-verso-una-tutela-piu-estesa/",
-          "i": "https://lovesmeralda.eu/img/hero-1.jpg"
+          "u": "https://lovesmeralda.eu/notizie/a-la-maddalena-un-orto-che-coltiva-inclusione/",
+          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
         },
         {
           "p": "lovecortina",
@@ -1120,14 +1154,6 @@
           "d": "2026-12-26",
           "u": "https://lovecortina.eu/notizie/il-mito-di-maranello-si-racconta-a-cortina-con-tommaso-ebhardt/",
           "i": "https://lovecortina.eu/img/loc-cortina.jpg"
-        },
-        {
-          "p": "lovecampiglio",
-          "t": "Natale a Campiglio: sotto osservazione il volume dell'après ski",
-          "s": "Durante le vacanze natalizie sono previsti controlli su musica alta e après ski a Madonna di Campiglio. Al centro c'è l'equilibrio tra festa e tranquillità.",
-          "d": "2026-12-26",
-          "u": "https://lovecampiglio.eu/notizie/natale-a-campiglio-sotto-osservazione-il-volume-dell-apres-ski/",
-          "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
         },
         {
           "p": "lovecervinia",
@@ -1139,44 +1165,76 @@
         },
         {
           "p": "lovetenerife",
-          "t": "Las Teresitas, Santa Cruz si schiera per le barche e richiama la storia",
-          "s": "Il Comune di Santa Cruz de Tenerife vuole che le imbarcazioni restino sulla spiaggia di Las Teresitas e sostiene la sua posizione con ragioni storiche.",
+          "t": "Tenerife accoglie la Coppa del Mondo: cosa controllare prima della visita",
+          "s": "Il trofeo arriva sull'isola e sarà possibile andare a vederlo. Prima di muoversi conviene verificare sede, orari e ultimo giorno utile.",
           "d": "2026-12-26",
-          "u": "https://lovetenerife.eu/it/notizie/las-teresitas-santa-cruz-si-schiera-per-le-barche-e-richiama-la-storia/",
-          "i": "https://lovetenerife.eu/img/loc-santacruz.jpg"
-        },
-        {
-          "p": "loveformentera",
-          "t": "Giocattoli solidali, a Formentera l'iniziativa è alla sedicesima edizione",
-          "s": "Sull'isola c'è la XVI campagna solidale di raccolta giocattoli. Luoghi, scadenze e modalità vanno verificati prima di partecipare.",
-          "d": "2026-12-26",
-          "u": "https://loveformentera.eu/it/notizie/giocattoli-solidali-a-formentera-l-iniziativa-e-alla-sedicesima-edizio/",
-          "i": "https://loveformentera.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "lovemykonos",
-          "t": "Mykonos, Naguib Sawiris punta sull'alta ospitalità con 100 milioni di euro",
-          "s": "L'investitore egiziano è legato a un progetto da 100 milioni di euro che porta sull'isola un nuovo marchio internazionale di ospitalità di lusso.",
-          "d": "2026-12-26",
-          "u": "https://lovemykonos.eu/it/notizie/mykonos-naguib-sawiris-punta-sull-alta-ospitalita-con-100-milioni-di-e/",
-          "i": "https://lovemykonos.eu/img/hero-1.jpg"
+          "u": "https://lovetenerife.eu/it/notizie/tenerife-accoglie-la-coppa-del-mondo-cosa-controllare-prima-della-visi/",
+          "i": "https://lovetenerife.eu/img/hero-1.jpg"
         }
       ],
       "de": [
         {
           "p": "lovegarda",
-          "t": "Unterwegs am Sonntag, 27. Dezember: Baustellen in Lonato, Dro und Malcesine",
-          "s": "Gesperrte Straßen in Lonato del Garda und Dro, in Malcesine sonntags keine Wechselverkehrsregelung. Arbeiten auch in Bussolengo.",
-          "d": "2026-12-26",
-          "u": "https://lovegarda.eu/de/news/domenica-27-dicembre-al-volante-i-cantieri-da-conoscere-tra-lonato-dro/",
-          "i": "https://lovegarda.eu/img/hero-3.jpg"
+          "t": "Silvester in Riva: Tanzen unter freiem Himmel im Zentrum",
+          "s": "Am Donnerstag, 31. Dezember, legen ab 22.30 Uhr DJs von Radio VivaFm auf der Piazza Garibaldi und der Piazza Battisti auf.",
+          "d": "2026-12-27",
+          "u": "https://lovegarda.eu/de/news/san-silvestro-a-riva-il-centro-diventa-una-pista-da-ballo/",
+          "i": "https://lovegarda.eu/img/sp-riva.jpg"
+        },
+        {
+          "p": "loveportofino",
+          "t": "Von Camogli in die Altstadt von Genua: Neustart für die Fischer in der Via di Ravecca",
+          "s": "Die Fischer aus Camogli kommen in die Via di Ravecca in Genua und sehen darin einen neuen Anfang.",
+          "d": "2026-12-27",
+          "u": "https://loveportofino.eu/de/news/da-camogli-al-centro-di-genova-i-pescatori-ripartono-da-via-di-ravecca/",
+          "i": "https://loveportofino.eu/img/hero-2.jpg"
+        },
+        {
+          "p": "lovericcione",
+          "t": "Adriagrüße am Skilift: Riccione wirbt bis April im Trentino",
+          "s": "Riccione und die Seilbahngesellschaft Folgarida Marilleva setzen ihre Zusammenarbeit fort: Im Winter wirbt das Meer in den Bergen, im Sommer werben die Berge am Meer.",
+          "d": "2026-12-27",
+          "u": "https://lovericcione.eu/de/news/riccione-si-mostra-agli-sciatori-spot-sulle-piste-fino-ad-aprile/",
+          "i": "https://lovericcione.eu/img/hero-3.jpg"
+        },
+        {
+          "p": "lovecapri",
+          "t": "Film ab auf der Insel: Capri-Hollywood bringt das Kino zurück",
+          "s": "Mit Capri-Hollywood rückt auf Capri wieder das Kino in den Mittelpunkt. Ende Dezember schaut man damit erneut auf die Insel.",
+          "d": "2026-12-27",
+          "u": "https://lovecapri.eu/de/news/ciak-sull-isola-con-capri-hollywood-torna-il-grande-schermo/",
+          "i": "https://lovecapri.eu/img/loc-capri.jpg"
+        },
+        {
+          "p": "lovesmeralda",
+          "t": "Luminance vor der Costa Smeralda: eine Luxusjacht mit eigenem Kino",
+          "s": "Die Superjacht eines ukrainischen Magnaten, deren Wert mit 500 Millionen Euro angegeben wird, ist an der Costa Smeralda. An Bord gibt es einen Hubschrauberlandeplatz und ein Kino.",
+          "d": "2026-12-27",
+          "u": "https://lovesmeralda.eu/de/news/in-costa-smeralda-spicca-luminance-il-gigante-del-mare-con-cinema-a-bo/",
+          "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
+        },
+        {
+          "p": "lovecampiglio",
+          "t": "Madonna di Campiglio: Al-B.Band spielt am 30. Dezember im Piano 54",
+          "s": "Einen Tag vor Silvester steht im Piano 54 in Madonna di Campiglio Musik der Al-B.Band auf dem Programm.",
+          "d": "2026-12-27",
+          "u": "https://lovecampiglio.eu/de/news/campiglio-il-30-dicembre-si-ascolta-la-al-b-band-al-piano-54/",
+          "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Vom Tresen ins Klassenzimmer: Formenteras Kartenspiele sollen weiterleben",
+          "s": "Die traditionellen Kartenspiele der Insel sollen bewahrt werden. Der Weg führt von den Bars bis in die Schulen.",
+          "d": "2026-12-27",
+          "u": "https://loveformentera.eu/de/news/formentera-vuole-salvare-le-sue-carte-il-gioco-passa-dal-bar-alla-scuo/",
+          "i": "https://loveformentera.eu/img/hero-2.jpg"
         },
         {
           "p": "lovecomo",
-          "t": "Como: In Teilen der Altstadt heißt es Rad schieben, neue Schilder bis Juni geplant",
-          "s": "Die Stadt hat 62.000 Euro für neue Beschilderung in der Altstadt bewilligt. Was Besucher mit Fahrrad, E-Scooter oder Auto wissen sollten.",
+          "t": "Como: Via Santa Marta wird nach der Überschwemmung instand gesetzt",
+          "s": "Das Projekt für 155.000 Euro zur Reparatur von Straße, Leitplanken und weiteren Schäden ist genehmigt. Die Bauarbeiten sollen 72 Tage dauern.",
           "d": "2026-12-26",
-          "u": "https://lovecomo.eu/de/news/como-in-centro-bici-a-mano-in-diverse-zone-i-nuovi-cartelli-previsti-e/",
+          "u": "https://lovecomo.eu/de/news/como-via-santa-marta-si-ricostruisce-dopo-l-esondazione/",
           "i": "https://lovecomo.eu/img/co-como.jpg"
         },
         {
@@ -1196,28 +1254,12 @@
           "i": "https://loveforte.eu/img/loc-pietrasanta.jpg"
         },
         {
-          "p": "loveportofino",
-          "t": "Golf am Kai: In Rapallo wird der Hafen Riva zum Spielfeld",
-          "s": "Unter dem Namen \"Golf street\" soll der Hafen Riva in Rapallo durch Bena zu einem ungewöhnlichen Golfplatz werden.",
-          "d": "2026-12-26",
-          "u": "https://loveportofino.eu/de/news/a-rapallo-il-golf-scende-in-banchina-porto-riva-diventa-un-campo/",
-          "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
-        },
-        {
           "p": "lovesanremo",
-          "t": "Sanremo 77: early guessing begins for the Eurovision night",
-          "s": "Fans are already asking which leading artists could win the evening linked to Eurovision. For now, these are only predictions.",
+          "t": "Sanremo baseball: three youngsters keep training through winter",
+          "s": "Three prospects from Sanremo Baseball, the town's club, are already at work in Winter Camps.",
           "d": "2026-12-26",
-          "u": "https://lovesanremo.eu/en/news/sanremo-77-si-apre-il-toto-nomi-per-la-serata-eurovision/",
+          "u": "https://lovesanremo.eu/en/news/baseball-a-sanremo-tre-giovani-si-allenano-anche-d-inverno/",
           "i": "https://lovesanremo.eu/img/loc-sanremo.jpg"
-        },
-        {
-          "p": "lovericcione",
-          "t": "Maler, Architekt und Mönch: Cattolica entdeckt Cesare Pronti neu",
-          "s": "Am Dienstag, 29. Dezember, um 17 Uhr widmet die städtische Galerie Santa Croce dem 1626 in Cattolica geborenen Barockkünstler einen öffentlichen Gesprächsabend.",
-          "d": "2026-12-26",
-          "u": "https://lovericcione.eu/de/news/pittore-architetto-e-frate-cattolica-riscopre-cesare-pronti-a-400-anni/",
-          "i": "https://lovericcione.eu/img/rc-cattolica.jpg"
         },
         {
           "p": "lovelignano",
@@ -1229,19 +1271,11 @@
         },
         {
           "p": "loveamalfi",
-          "t": "Musik zu den Feiertagen: Konzerte im Auditorium von Ravello",
-          "s": "Ravello lädt in der Festzeit zu Konzerten in sein Auditorium ein. Programm, Uhrzeiten und Einlass sollte man vorab prüfen.",
+          "t": "Sturmböen in Maiori: Putz löst sich von Haus am Corso Reginna",
+          "s": "Starker Wind hat Teile des Putzes von einem Gebäude an einer zentralen Straße in Maiori gelöst. Fußgänger sollten vorsichtig sein.",
           "d": "2026-12-26",
-          "u": "https://loveamalfi.eu/de/news/feste-in-musica-a-ravello-appuntamento-in-auditorium/",
-          "i": "https://loveamalfi.eu/img/loc-ravello.jpg"
-        },
-        {
-          "p": "lovecapri",
-          "t": "Weihnachten und Brauchtum: Sonderfolge von \"Ma di cosa parliamo?\" bei Capri Event",
-          "s": "Die Sendung \"Ma di cosa parliamo?\" widmet bei Capri Event eine Sonderausgabe den Themen Weihnachten und Tradition.",
-          "d": "2026-12-26",
-          "u": "https://lovecapri.eu/de/news/capri-event-dedica-al-natale-un-appuntamento-speciale-di-ma-di-cosa-pa/",
-          "i": "https://lovecapri.eu/img/loc-capri.jpg"
+          "u": "https://loveamalfi.eu/de/news/vento-forte-a-maiori-cade-intonaco-da-un-edificio-in-corso-reginna/",
+          "i": "https://loveamalfi.eu/img/loc-maiori.jpg"
         },
         {
           "p": "lovesalento",
@@ -1260,28 +1294,12 @@
           "i": "https://lovetaormina.eu/img/hero-3.jpg"
         },
         {
-          "p": "lovesmeralda",
-          "t": "La Maddalena: Ein Garten, in dem Gemeinschaft wächst",
-          "s": "Pollice Verde heißt ein inklusiver Gemüsegarten, der Selbstständigkeit und Zusammenhalt fördern soll.",
-          "d": "2026-12-26",
-          "u": "https://lovesmeralda.eu/de/news/a-la-maddalena-un-orto-che-coltiva-inclusione/",
-          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
-        },
-        {
           "p": "lovecortina",
           "t": "Tizians Licht: Theaterpremiere in seinem Heimatort Pieve di Cadore",
           "s": "Am Dienstag, 29. Dezember, um 21 Uhr hat \"La luce di Tiziano\" im Auditorium Cos.Mo. Premiere, mit Theater und eigens komponierter Musik. Der Eintritt ist frei.",
           "d": "2026-12-26",
           "u": "https://lovecortina.eu/de/news/a-pieve-di-cadore-il-teatro-racconta-l-ultima-notte-creativa-di-tizian/",
           "i": "https://lovecortina.eu/img/loc-sanvito.jpg"
-        },
-        {
-          "p": "lovecampiglio",
-          "t": "Meer und Schnee: Campiglio und Riccione bleiben Partner",
-          "s": "Das Skigebiet Madonna di Campiglio und der Badeort Riccione setzen ihre touristische Zusammenarbeit fort.",
-          "d": "2026-12-26",
-          "u": "https://lovecampiglio.eu/de/news/mare-e-neve-continua-l-intesa-tra-campiglio-e-riccione/",
-          "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
         },
         {
           "p": "lovelivigno",
@@ -1309,19 +1327,11 @@
         },
         {
           "p": "lovetenerife",
-          "t": "Bernadette Gorman: viele Welten und ein Herz für Teneriffa",
-          "s": "Drei Staatsangehörigkeiten, vier Sprachen und eine tiefe Verbundenheit mit der Insel prägen das Bild von Bernadette Gorman.",
+          "t": "Silvester für Kinder: Santa Cruz feiert schon am Sonntag",
+          "s": "Am Sonntag, dem 27. Dezember, verabschiedet Teneriffas Hauptstadt das Jahr 2026 vorzeitig mit ihrer traditionellen Silvesterfeier für Kinder.",
           "d": "2026-12-26",
-          "u": "https://lovetenerife.eu/de/news/bernadette-gorman-una-storia-tra-piu-mondi-con-tenerife-nel-cuore/",
-          "i": "https://lovetenerife.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "loveformentera",
-          "t": "Wohnen auf Formentera und Ibiza: Die Krise hält an",
-          "s": "Das Wohnungsproblem auf beiden Inseln bleibt ungelöst, eine Entspannung ist nicht in Sicht.",
-          "d": "2026-12-26",
-          "u": "https://loveformentera.eu/de/news/casa-a-formentera-e-ibiza-l-emergenza-continua/",
-          "i": "https://loveformentera.eu/img/hero-3.jpg"
+          "u": "https://lovetenerife.eu/de/news/capodanno-dei-bambini-a-santa-cruz-domenica-si-festeggia-in-anticipo/",
+          "i": "https://lovetenerife.eu/img/loc-santacruz.jpg"
         },
         {
           "p": "lovemykonos",
@@ -1348,19 +1358,43 @@
           "i": "https://loveiseo.eu/img/is-franciacorta.jpg"
         },
         {
+          "p": "lovericcione",
+          "t": "Cattolica: Kameras sollen künftig die Zufahrten ins Zentrum überwachen",
+          "s": "An fünf Stellen in Cattolica werden elektronische Zufahrtskontrollen für verkehrsberuhigte Bereiche und Fußgängerzonen eingerichtet. Die Montage ist für Anfang 2027 geplant, danach folgt ein Testbetrieb.",
+          "d": "2026-12-27",
+          "u": "https://lovericcione.eu/de/news/cattolica-accessi-al-centro-sotto-controllo-elettronico-cinque-varchi/",
+          "i": "https://lovericcione.eu/img/rc-cattolica.jpg"
+        },
+        {
+          "p": "lovecampiglio",
+          "t": "Zweites Leben für alte Gondeln in Campiglio",
+          "s": "Ausgediente Kabinen von Bergbahnen bekommen neue Aufgaben: als Suite, als Restaurant oder als Bushaltestelle.",
+          "d": "2026-12-27",
+          "u": "https://lovecampiglio.eu/de/news/a-campiglio-le-vecchie-cabinovie-cambiano-mestiere/",
+          "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Fähren nach Ibiza: Formentera will Sicherheit für die Einwohner",
+          "s": "Die Insel fordert Änderungen bei den Schiffsverbindungen mit Ibiza, damit sich die Bewohner auf ihre Fahrten verlassen können.",
+          "d": "2026-12-27",
+          "u": "https://loveformentera.eu/de/news/traghetti-per-ibiza-formentera-vuole-garanzie-per-i-residenti/",
+          "i": "https://loveformentera.eu/img/hero-1.jpg"
+        },
+        {
           "p": "lovegarda",
-          "t": "Gedichte oder Romane in der Schublade? Literaturwettbewerb in Desenzano läuft bis 31. Januar",
-          "s": "Vier Kategorien, freies Thema und ein Preis für junge Autoren: Anmeldungen sind bis zum 31. Januar 2027 möglich.",
+          "t": "Unterwegs am Sonntag, 27. Dezember: Baustellen in Lonato, Dro und Malcesine",
+          "s": "Gesperrte Straßen in Lonato del Garda und Dro, in Malcesine sonntags keine Wechselverkehrsregelung. Arbeiten auch in Bussolengo.",
           "d": "2026-12-26",
-          "u": "https://lovegarda.eu/de/news/poesie-e-romanzi-nel-cassetto-a-desenzano-c-e-un-concorso-aperto-fino/",
-          "i": "https://lovegarda.eu/img/news-desenzano.jpg"
+          "u": "https://lovegarda.eu/de/news/domenica-27-dicembre-al-volante-i-cantieri-da-conoscere-tra-lonato-dro/",
+          "i": "https://lovegarda.eu/img/hero-3.jpg"
         },
         {
           "p": "lovecomo",
-          "t": "Como: Schwimmbad Sinigaglia bleibt auch im Januar 2027 offen",
-          "s": "Die Stadt verlängert den Betrieb durch Como Servizi Urbani um einen Monat, weil die Ausschreibung für den neuen Betreiber noch läuft. Eine Schließung ist damit abgewendet.",
+          "t": "Como: Neue Regeln für Räder und Lieferverkehr in der Altstadt ab Juni",
+          "s": "Die Stadt stellt 62.000 Euro für neue Schilder in der verkehrsberuhigten Zone bereit. Die Verbote und Zeitfenster gelten erst, wenn alles beschildert ist, voraussichtlich ab Juni 2027.",
           "d": "2026-12-26",
-          "u": "https://lovecomo.eu/de/news/como-la-piscina-sinigaglia-resta-aperta-anche-a-gennaio-2027/",
+          "u": "https://lovecomo.eu/de/news/como-in-centro-storico-le-nuove-regole-per-bici-e-consegne-arriveranno/",
           "i": "https://lovecomo.eu/img/co-como.jpg"
         },
         {
@@ -1381,34 +1415,34 @@
         },
         {
           "p": "loveportofino",
-          "t": "Weihnachten in Santa Margherita Ligure: Bühne, Elf und Hausbesuch",
-          "s": "Aufführungen, Musicals, der Große Elf und ein Weihnachtsmann, der nach Hause kommt: So feiert Santa Margherita Ligure.",
+          "t": "Golf am Kai: In Rapallo wird der Hafen Riva zum Spielfeld",
+          "s": "Unter dem Namen \"Golf street\" soll der Hafen Riva in Rapallo durch Bena zu einem ungewöhnlichen Golfplatz werden.",
           "d": "2026-12-26",
-          "u": "https://loveportofino.eu/de/news/santa-margherita-ligure-un-natale-tra-palco-elfi-e-visite-a-domicilio/",
-          "i": "https://loveportofino.eu/img/hero-4.jpg"
+          "u": "https://loveportofino.eu/de/news/a-rapallo-il-golf-scende-in-banchina-porto-riva-diventa-un-campo/",
+          "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
         },
         {
-          "p": "lovericcione",
-          "t": "Mit Nikolausmützen am Meer: 500 Menschen wandern in Misano für die Caritas",
-          "s": "Gelungene Premiere für La Smaltìda: Am 26. Dezember waren über 500 Menschen an der Strandpromenade von Misano Adriatico unterwegs. Die Startgelder gehen an die örtliche Caritas.",
+          "p": "lovesanremo",
+          "t": "Paintbrush at the ready: De Martino fronts the Sanremo 2027 teaser",
+          "s": "In the promo for the 2027 Sanremo Festival, Stefano De Martino turns up in an unexpected role: a house painter.",
           "d": "2026-12-26",
-          "u": "https://lovericcione.eu/de/news/berretti-rossi-sul-mare-a-misano-in-500-camminano-per-la-caritas/",
-          "i": "https://lovericcione.eu/img/rc-misano.jpg"
+          "u": "https://lovesanremo.eu/en/news/pennello-in-mano-per-de-martino-il-festival-2027-si-annuncia-cosi/",
+          "i": "https://lovesanremo.eu/img/loc-sanremo.jpg"
         },
         {
           "p": "loveamalfi",
-          "t": "Weihnachten in Atrani: Feuerwerk zur Calata della Stella",
-          "s": "In der Weihnachtsnacht erlebte das Dorf neben Amalfi die Calata della Stella, den „Abstieg des Sterns“, mit einem Feuerwerk.",
+          "t": "Ravello: Überraschung am Weihnachtstag",
+          "s": "Am 25. Dezember gab es in Ravello an der Amalfiküste einen unerwarteten Besuch nach einem halben Jahrhundert. Einzelheiten sind noch nicht bekannt.",
           "d": "2026-12-26",
-          "u": "https://loveamalfi.eu/de/news/atrani-fuochi-d-artificio-a-natale-con-la-calata-della-stella/",
-          "i": "https://loveamalfi.eu/img/hero-4.jpg"
+          "u": "https://loveamalfi.eu/de/news/a-ravello-un-natale-con-una-sorpresa-attesa-da-nessuno/",
+          "i": "https://loveamalfi.eu/img/loc-ravello.jpg"
         },
         {
           "p": "lovecapri",
-          "t": "Silvester auf Capri: Gianluigi Lembo öffnet wieder das Anema e Core",
-          "s": "Die Taverna Anema e Core öffnet zum Jahreswechsel im Rahmen von Capri, Hollywood. Gianluigi Lembo setzt dabei auf Wonder Manage.",
+          "t": "Weihnachten und Brauchtum: Sonderfolge von \"Ma di cosa parliamo?\" bei Capri Event",
+          "s": "Die Sendung \"Ma di cosa parliamo?\" widmet bei Capri Event eine Sonderausgabe den Themen Weihnachten und Tradition.",
           "d": "2026-12-26",
-          "u": "https://lovecapri.eu/de/news/capodanno-a-capri-l-anema-e-core-torna-ad-aprire-con-gianluigi-lembo/",
+          "u": "https://lovecapri.eu/de/news/capri-event-dedica-al-natale-un-appuntamento-speciale-di-ma-di-cosa-pa/",
           "i": "https://lovecapri.eu/img/loc-capri.jpg"
         },
         {
@@ -1429,11 +1463,11 @@
         },
         {
           "p": "lovesmeralda",
-          "t": "Gallura: Mehr Schutz für das Meer in Aussicht",
-          "s": "Die beiden besonderen Meeresschutzgebiete der Gallura sollen voraussichtlich wachsen. Grenzen, Zeitplan und konkrete Folgen sind noch offen.",
+          "t": "La Maddalena: Ein Garten, in dem Gemeinschaft wächst",
+          "s": "Pollice Verde heißt ein inklusiver Gemüsegarten, der Selbstständigkeit und Zusammenhalt fördern soll.",
           "d": "2026-12-26",
-          "u": "https://lovesmeralda.eu/de/news/mare-di-gallura-si-va-verso-una-tutela-piu-estesa/",
-          "i": "https://lovesmeralda.eu/img/hero-1.jpg"
+          "u": "https://lovesmeralda.eu/de/news/a-la-maddalena-un-orto-che-coltiva-inclusione/",
+          "i": "https://lovesmeralda.eu/img/loc-maddalena.jpg"
         },
         {
           "p": "lovecortina",
@@ -1442,14 +1476,6 @@
           "d": "2026-12-26",
           "u": "https://lovecortina.eu/de/news/il-mito-di-maranello-si-racconta-a-cortina-con-tommaso-ebhardt/",
           "i": "https://lovecortina.eu/img/loc-cortina.jpg"
-        },
-        {
-          "p": "lovecampiglio",
-          "t": "Weihnachten in Campiglio: Wie laut darf Après-Ski sein?",
-          "s": "In den Weihnachtsferien stehen in Madonna di Campiglio laute Musik und Après-Ski im Fokus von Kontrollen. Es geht um die Balance zwischen Feiern und Ruhe.",
-          "d": "2026-12-26",
-          "u": "https://lovecampiglio.eu/de/news/natale-a-campiglio-sotto-osservazione-il-volume-dell-apres-ski/",
-          "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
         },
         {
           "p": "lovecervinia",
@@ -1461,27 +1487,11 @@
         },
         {
           "p": "lovetenerife",
-          "t": "Las Teresitas: Santa Cruz will die Boote behalten und verweist auf die Geschichte",
-          "s": "Die Stadtverwaltung von Santa Cruz de Tenerife setzt sich dafür ein, dass die Boote am Strand Las Teresitas bleiben, und begründet das historisch.",
+          "t": "Der WM-Pokal auf Teneriffa: Das sollten Sie vor dem Besuch prüfen",
+          "s": "Die Trophäe kommt auf die Insel und kann besichtigt werden. Vor der Anfahrt sollte man Ort, Öffnungszeiten und letzten Besuchstag klären.",
           "d": "2026-12-26",
-          "u": "https://lovetenerife.eu/de/news/las-teresitas-santa-cruz-si-schiera-per-le-barche-e-richiama-la-storia/",
-          "i": "https://lovetenerife.eu/img/loc-santacruz.jpg"
-        },
-        {
-          "p": "loveformentera",
-          "t": "Spielzeug für den guten Zweck: Formentera zählt die 16. Ausgabe",
-          "s": "Auf der Insel gibt es die 16. Solidaritätsaktion zum Sammeln von Spielzeug. Orte, Fristen und Bedingungen sollte man vor dem Mitmachen prüfen.",
-          "d": "2026-12-26",
-          "u": "https://loveformentera.eu/de/news/giocattoli-solidali-a-formentera-l-iniziativa-e-alla-sedicesima-edizio/",
-          "i": "https://loveformentera.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "lovemykonos",
-          "t": "Mykonos: Naguib Sawiris setzt mit 100 Millionen Euro auf Luxushotellerie",
-          "s": "Der ägyptische Investor steht hinter einem 100 Millionen Euro schweren Vorhaben, das eine neue internationale Luxusmarke für Gastlichkeit auf die Insel bringt.",
-          "d": "2026-12-26",
-          "u": "https://lovemykonos.eu/de/news/mykonos-naguib-sawiris-punta-sull-alta-ospitalita-con-100-milioni-di-e/",
-          "i": "https://lovemykonos.eu/img/hero-1.jpg"
+          "u": "https://lovetenerife.eu/de/news/tenerife-accoglie-la-coppa-del-mondo-cosa-controllare-prima-della-visi/",
+          "i": "https://lovetenerife.eu/img/hero-1.jpg"
         }
       ]
     }
