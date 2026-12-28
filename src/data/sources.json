@@ -15,6 +15,30 @@
    "type": "rss",
    "filter": true,
    "url": "https://atlantea.news/feed/"
+  },
+  {
+   "id": "gnews-en",
+   "name": "Google News",
+   "type": "rss",
+   "gnews": true,
+   "filter": true,
+   "url": "https://news.google.com/rss/search?q=Santorini%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+   "id": "gnews-it",
+   "name": "Google News",
+   "type": "rss",
+   "gnews": true,
+   "filter": true,
+   "url": "https://news.google.com/rss/search?q=Santorini%20when%3A7d&hl=it&gl=IT&ceid=IT%3Ait"
+  },
+  {
+   "id": "gnews-de",
+   "name": "Google News",
+   "type": "rss",
+   "gnews": true,
+   "filter": true,
+   "url": "https://news.google.com/rss/search?q=Santorin%20when%3A7d&hl=de&gl=DE&ceid=DE%3Ade"
   }
  ],
  "events": [
