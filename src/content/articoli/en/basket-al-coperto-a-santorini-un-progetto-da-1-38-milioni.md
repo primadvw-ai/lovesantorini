@@ -8,6 +8,7 @@ image: "/img/loc-fira.jpg"
 source: "Naxos Press"
 sourceUrl: "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLUZkaXAxM1JFLXAtVmlIYUY3a01aUmhYNXVXOS1oV291Q3F0ekJwazBuX1Y5bDZDeEZ1S1JvdVM4V2pZb0tTWkhUcGJ1VnQ0YkNJRUNFUDRuVi1WV0xZSFl1N3NWQ2FkZlQxVlNtN1VwWkc5enRkTWYxWm83NExKLTFqWkJOQlhpYmJCdEVDUG9TV01SdGFwYU1iSUtVUldCVnU0X20zaWZUVjB6S0NqZlpwODhOUTgwZnc?oc=5"
 news: true
+draft: true
 ---
 Santorini is set to invest in a new sports facility. The project is an indoor basketball court, with a price tag of 1.38 million euros.
 

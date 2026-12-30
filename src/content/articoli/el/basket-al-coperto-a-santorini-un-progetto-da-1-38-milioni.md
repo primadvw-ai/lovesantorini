@@ -8,6 +8,7 @@ image: "/img/loc-fira.jpg"
 source: "Naxos Press"
 sourceUrl: "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLUZkaXAxM1JFLXAtVmlIYUY3a01aUmhYNXVXOS1oV291Q3F0ekJwazBuX1Y5bDZDeEZ1S1JvdVM4V2pZb0tTWkhUcGJ1VnQ0YkNJRUNFUDRuVi1WV0xZSFl1N3NWQ2FkZlQxVlNtN1VwWkc5enRkTWYxWm83NExKLTFqWkJOQlhpYmJCdEVDUG9TV01SdGFwYU1iSUtVUldCVnU0X20zaWZUVjB6S0NqZlpwODhOUTgwZnc?oc=5"
 news: true
+draft: true
 ---
 Μια νέα αθλητική υποδομή μπαίνει στον σχεδιασμό της Σαντορίνης. Πρόκειται για κλειστό γήπεδο μπάσκετ, με ποσό που φτάνει το 1,38 εκατομμύριο ευρώ.
 
